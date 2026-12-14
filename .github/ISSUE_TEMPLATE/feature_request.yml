@@ -1,0 +1,24 @@
+name: New place or new idea
+description: Suggest a place to add, a new field, or a change to the scripts
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should be added or changed
+      description: For a new place, give its name, address and submit page, and what the submit page shows (form or account, price, CAPTCHA). A pull request that edits data/directories.csv is even better.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where it comes from
+      description: Your own knowledge, or a public list. If a list, name it and its licence. Rows copied from a list with no licence cannot be accepted.
+    validations:
+      required: true
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Disclosure
+      options:
+        - label: I run this place or am paid by it (that is fine; please say so)

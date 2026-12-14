@@ -1,0 +1,92 @@
+name,url,http_status,reason,checked_at,sources
+Agent.ai,https://agent.ai/,200,redirected to unrelated site (builderpack.com) from this network,2026-10-10,own
+AI Agents Base,https://aiagentsbase.com,404,http_404 (root 404),2026-10-10,github:best-of-ai/ai-directories
+AI Directory,https://aidirectory.wiki,,no_response: curl: (6) Could not resolve host: aidirectory.wiki,2026-10-10,github:best-of-ai/ai-directories
+AI Hustle,https://aihustle.tools,,no_response: curl: (6) Could not resolve host: aihustle.tools,2026-10-10,github:best-of-ai/ai-directories
+AI PEDIA HUB,https://aipediahub.com/,200,blank page served (no content),2026-10-10,github:best-of-ai/ai-directories
+AI Scout,https://aiscout.net/,,http_520 (root 520),2026-10-10,own
+AI Search Visibility & Optimization Tools,https://www.aeotools.space,302,redirects to ww38 parking host,2026-10-10,github:best-of-ai/ai-directories
+AI Sites Net,https://ai-sites.net/,,no_response: curl: (6) Could not resolve host: ai-sites.net,2026-10-10,github:best-of-ai/ai-directories
+AI Tool Hunt,https://www.aitoolhunt.com/,,no_response: curl: (28) Operation timed out after 15004 milliseconds with 0 bytes received,2026-10-10,own
+AI Tools by Neil Patel,https://aitools.neilpatel.com/submit/,200,directory gone: redirects to Ubersuggest apps/integrations page,2026-10-10,github:theshubh77/awesome-saas-directories
+AI Tools Explore,https://aiex.me/,200,parked (/lander redirect),2026-10-10,github:best-of-ai/ai-directories
+AI Tools Guru,https://aitoolguru.com/,,no_response: curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received,2026-10-10,github:best-of-ai/ai-directories
+AI Tools Love,https://aitools.love/,,no_response: curl: (6) Could not resolve host: aitools.love,2026-10-10,github:best-of-ai/ai-directories
+AI Tools Pin,https://aitoolspin.com/,,no_response: curl: (6) Could not resolve host: aitoolspin.com,2026-10-10,github:best-of-ai/ai-directories
+AIDir,https://aidir.wiki,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to aidir.wiki:443,2026-10-10,github:best-of-ai/ai-directories
+AISuperSmart,https://www.aisupersmart.com/ai-tools-directory/,200,parked/for-sale page,2026-10-10,github:best-of-ai/ai-directories
+AiToolz,https://aitoolz.net,200,domain hijacked: adult spam content,2026-10-10,github:best-of-ai/ai-directories
+Aixyz,https://www.aixyz.co,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.aixyz.co:443,2026-10-10,github:best-of-ai/ai-directories
+All Startups,https://www.allstartups.info/Startups/Submit,,no_response: curl: (60) SSL certificate problem: certificate has expired More details here: https://cur,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+All Things AI,https://allthingsai.com/,,no_response: curl: (6) Could not resolve host: allthingsai.com,2026-10-10,github:best-of-ai/ai-directories
+Android Community,https://androidcommunity.com/,,no_response: curl: (28) Connection timed out after 15002 milliseconds,2026-10-10,own
+AppAdvice,https://appadvice.com/,,DNS does not resolve (two independent fetchers),2026-10-10,own
+AppCritic,https://appcritic.net/,,no_response: curl: (28) Connection timed out after 15005 milliseconds,2026-10-10,own
+AppGrooves,https://appgrooves.com/,,no_response: curl: (6) Could not resolve host: appgrooves.com,2026-10-10,own
+AppPearl,https://apppearl.com/,200,domain hijacked: casino page,2026-10-10,own
+AppSliced,https://appsliced.co/,200,redirects to different domain appraven.net,2026-10-10,own
+AppsRead,https://www.appsread.com/,200,repurposed: now a digital-marketing agency site,2026-10-10,own
+AppSumo,https://appsumo.com/,200,duplicate of the AppSumo Marketplace entry (sell.appsumo.com),2026-10-10,github:mahseema/awesome-saas-directories
+AppsZoom,https://www.appszoom.com/,,no_response: curl: (7) Failed to connect to www.appszoom.com port 443 after 475 ms: Couldn't connect to,2026-10-10,own
+Appvita,https://www.appvita.com/,200,redirects to personal site onk.io,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Best10Apps,https://www.best10apps.com/,521,http_521 (root 521),2026-10-10,own
+BetaPage,https://betapage.co/,200,redirects to different domain pitchwall.co,2026-10-10,own
+Builders.to,https://builders.to/projects/new,,no_response: curl: (6) Could not resolve host: builders.to,2026-10-10,github:theshubh77/awesome-saas-directories
+Byblos AI,https://byblosai.com/,200,parked (/lander redirect),2026-10-10,github:best-of-ai/ai-directories
+ChooseTheAI,https://choosetheai.com/,,no_response: curl: (7) Failed to connect to choosetheai.com port 443 after 497 ms: Couldn't connect to ,2026-10-10,github:best-of-ai/ai-directories
+ClaudePro.directory,https://claudepro.directory/,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to claudepro.directory:44,2026-10-10,github:best-of-ai/ai-directories
+Cloudbooklet AI,https://www.cloudbooklet.net/,200,"repurposed: now an AI chat product, no directory",2026-10-10,github:best-of-ai/ai-directories
+CogList AI,https://coglist.com/,,no_response: curl: (35) LibreSSL/3.3.6: error:1404B438:SSL routines:ST_CONNECT:tlsv1 alert internal err,2026-10-10,github:best-of-ai/ai-directories
+Collaborizm,https://www.collaborizm.com,200,defunct: page only points to a Substack,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Cool Startups,https://coolstartups.io/,,no_response: curl: (6) Could not resolve host: coolstartups.io,2026-10-10,github:mahseema/awesome-saas-directories
+CrazyMikesApps,https://crazymikesapps.com/,200,redirects to a YouTube channel,2026-10-10,own
+Demos.co,https://demos.co/,,no_response: curl: (6) Could not resolve host: demos.co,2026-10-10,github:mahseema/awesome-saas-directories
+Designer News,https://www.designernews.co/,402,HTTP 402 'Deployment Paused',2026-10-10,own
+Evolmagazine.com,https://www.evolmagazine.com/en/tools/,404,tools directory path 404; root shows placeholder 'Site ready',2026-10-10,github:best-of-ai/ai-directories
+Expify,https://www.expify.ai,,no_response: curl: (6) Could not resolve host: www.expify.ai,2026-10-10,github:best-of-ai/ai-directories
+FeedMyApp,https://feedmyapp.com/,,no_response: curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received,2026-10-10,own
+Futurepedia Wiki,https://futurepedia.wiki,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to futurepedia.wiki:443,2026-10-10,github:best-of-ai/ai-directories
+G2,https://www.g2.com/,403,duplicate: resolves to already-listed G2 Crowd,2026-10-10,github:best-directories/product-hunt-alternatives
+GPTStore.ai,https://gptstore.ai/,500,http_500 (root 500),2026-10-10,own
+IA sur mesure,https://iasurmesure.com/,,no_response: curl: (6) Could not resolve host: iasurmesure.com,2026-10-10,github:best-of-ai/ai-directories
+iOSnoops,https://www.iosnoops.com/,200,parked/for-sale page,2026-10-10,own
+LaunchCaster,https://launchcaster.xyz,,no_response: curl: (6) Could not resolve host: launchcaster.xyz,2026-10-10,github:tmckee09/awesome-product-launch-platforms-2026
+Launched,https://launched.io/SubmitStartup,,no_response: curl: (6) Could not resolve host: launched.io,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Loop,https://app.loopinput.com/,,no_response: curl: (60) SSL certificate problem: unable to get local issuer certificate More details he,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Makerlog,https://getmakerlog.com/,200,redirects to unrelated personal blog (ambitiousfounder.com),2026-10-10,own
+Marketing Tools List,https://marketingtoolslist.com,200,redirects to gambling spam domain,2026-10-10,github:best-of-ai/ai-directories
+Orbic AI,https://orbic.ai,200,parked/for-sale page,2026-10-10,github:best-of-ai/ai-directories
+PeerPush,https://peerpush.net/,200,redirects to different domain peerpush.com,2026-10-10,github:mahseema/awesome-saas-directories
+PitchGround,https://pitchground.com/,404,http_404 (root 404),2026-10-10,github:mahseema/awesome-saas-directories
+r/aitools,https://www.reddit.com/r/aitools/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
+r/AppBusiness,https://www.reddit.com/r/AppBusiness/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
+r/ProductHunters,https://www.reddit.com/r/ProductHunters/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
+r/sideprojects,https://www.reddit.com/r/sideprojects/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
+r/SoloFounders,https://www.reddit.com/r/SoloFounders/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
+r/TestMyApp,https://www.reddit.com/r/TestMyApp/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
+Remote Tools,https://remote.tools/,200,"repurposed: now social-media how-to guides, no product listing",2026-10-10,github:mahseema/awesome-saas-directories
+SaaSPromo,https://saaspromo.com/,200,parked (/lander redirect),2026-10-10,github:mahseema/awesome-saas-directories
+Sales Tools AI,https://salestoolsai.top/,200,default nginx welcome page,2026-10-10,github:best-of-ai/ai-directories
+SearchAiDirectory,https://searchaidirectory.com/,,no_response: curl: (6) Could not resolve host: searchaidirectory.com,2026-10-10,github:best-of-ai/ai-directories
+Simple Lister,https://simplelister.com/,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to simplelister.com:443,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Softonic,https://en.softonic.com/,,connection reset from two independent fetchers; could not verify,2026-10-10,own
+Software Select,https://softwareselecthq.com/,,no_response: curl: (6) Could not resolve host: softwareselecthq.com,2026-10-10,github:mahseema/awesome-saas-directories
+Startup Lift,https://startuplift.com/,200,parked/for-sale page,2026-10-10,github:mahseema/awesome-saas-directories
+Startup Tabs,https://startuptabs.com/,200,domain hijacked: now a crypto-casino page,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Startup Tools List,https://startuptoolslist.com,200,redirects to ww547 parking host,2026-10-10,github:best-of-ai/ai-directories
+Startuplist.in,https://startuplist.in/,,no_response: curl: (7) Failed to connect to startuplist.in port 443 after 834 ms: Couldn't connect to s,2026-10-10,github:best-of-ai/ai-directories
+Supertools,https://supertools.therundown.ai/,200,duplicate: resolves to already-listed The Rundown AI,2026-10-10,own
+TapRefer,https://www.taprefer.com,525,http_525 (root 525),2026-10-10,github:mahseema/awesome-saas-directories
+The Changelog,https://github.com/thechangelog/ping,200,GitHub repo thechangelog/ping is archived (last push 2020),2026-10-10,github:mmccaff/PlacesToPostYourStartup
+The iPhone App Review,https://www.theiphoneappreview.com/,200,domain hijacked: gambling spam,2026-10-10,own
+There's An AI,https://theresanai.com,,no_response: curl: (6) Could not resolve host: theresanai.com,2026-10-10,github:best-of-ai/ai-directories
+ToolFinder,https://toolfinder.wiki,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to toolfinder.wiki:443,2026-10-10,github:best-of-ai/ai-directories
+Tools Hub AI,https://toolshubai.com/,200,parked (/lander redirect),2026-10-10,github:best-of-ai/ai-directories
+Toolwave.io,https://www.toolwave.io,302,redirects to ww38 parking host,2026-10-10,github:best-of-ai/ai-directories
+TrustedBy,https://www.trustedby.ai/,,no_response: curl: (28) Operation timed out after 15005 milliseconds with 0 bytes received,2026-10-10,github:best-of-ai/ai-directories
+TrustList,https://www.trustlist.ai/,,no_response: curl: (60) SSL certificate problem: certificate has expired More details here: https://cur,2026-10-10,github:best-of-ai/ai-directories
+Vator,https://www.vator.tv/,200,site replaced by a Substack newsletter,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Victrays,https://www.Victrays.com/,,no_response: curl: (35) LibreSSL/3.3.6: error:1404B458:SSL routines:ST_CONNECT:tlsv1 unrecognized name,2026-10-10,github:best-of-ai/ai-directories
+Wellfound,https://wellfound.com/,200,duplicate: resolves to already-listed AngelList,2026-10-10,github:best-directories/product-hunt-alternatives
+Ycombinator,https://news.ycombinator.com/,200,duplicate: resolves to already-listed Show HN,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+Yet Another AI Tool Directory,https://yaatd.com/,200,blank page served (no content),2026-10-10,github:best-of-ai/ai-directories

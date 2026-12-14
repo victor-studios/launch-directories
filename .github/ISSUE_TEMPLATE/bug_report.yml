@@ -1,0 +1,26 @@
+name: Wrong or dead entry, or a bug in a script
+description: A place is dead, a field is wrong, or a script misbehaves
+labels: [bug]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options: ["A place is dead, parked or repurposed", "A field is wrong (method, cost, CAPTCHA, address)", "A script or the npm package"]
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: The row's id (first column of data/directories.csv), if this is about a place
+      placeholder: example-com
+  - type: textarea
+    id: what
+    attributes:
+      label: What you saw, and when
+      description: For a place, say what the page shows today and the date you looked. For a script, give the command, the Node version and the output.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Please do not paste email addresses, sign-in details or referral links.
