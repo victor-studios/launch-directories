@@ -1,0 +1,43 @@
+{
+  "name": "@victor-studios/launch-directories",
+  "version": "0.1.0",
+  "description": "A link-checked list of places to submit a startup, app or AI tool, as JSON and CSV: how to submit, cost, CAPTCHA, and when each link was last checked.",
+  "license": "(MIT AND CC-BY-4.0)",
+  "author": "Victor Studios (https://vstd.io)",
+  "repository": { "type": "git", "url": "git+https://github.com/victor-studios/launch-directories.git" },
+  "homepage": "https://github.com/victor-studios/launch-directories#readme",
+  "bugs": "https://github.com/victor-studios/launch-directories/issues",
+  "keywords": ["startup", "launch", "directories", "product-hunt-alternatives", "ai-directories", "submit", "dataset", "awesome-list"],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./directories.json": "./dist/directories.json",
+    "./dead.json": "./dist/dead.json",
+    "./sources.json": "./dist/sources.json",
+    "./directories.csv": "./data/directories.csv",
+    "./dead.csv": "./data/dead.csv",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "data/directories.csv", "data/dead.csv", "README.md", "LICENSE", "LICENSE-DATA", "SOURCES.md"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "generate": "node scripts/build.ts",
+    "build": "node scripts/build.ts --json && tsc -p tsconfig.build.json",
+    "typecheck": "node scripts/build.ts && tsc --noEmit",
+    "lint": "biome lint src scripts test",
+    "validate": "node scripts/validate.ts",
+    "format": "node scripts/render.ts",
+    "format:check": "node scripts/render.ts --check",
+    "check-links": "node scripts/check-links.ts",
+    "test": "node scripts/build.ts && node --test \"test/*.test.ts\"",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}

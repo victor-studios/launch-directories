@@ -1,0 +1,6 @@
+node_modules/
+dist/
+src/data.ts
+*.tgz
+.DS_Store
+link-check-report.md

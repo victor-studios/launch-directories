@@ -1,0 +1,80 @@
+name: Link check
+
+# Re-checks every address once a month and opens a pull request with what changed.
+# Only read-only GET requests are sent. Nothing is submitted anywhere.
+
+on:
+  schedule:
+    - cron: "17 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Check only this many rows (those checked longest ago). Leave empty to check all."
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Check links
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          case "$LIMIT" in
+            "") node scripts/check-links.ts --report link-check-report.md ;;
+            *[!0-9]*) echo "limit must be a whole number" >&2; exit 1 ;;
+            *) node scripts/check-links.ts --report link-check-report.md --limit "$LIMIT" ;;
+          esac
+
+      - name: Regenerate lists and validate
+        run: |
+          node scripts/render.ts
+          node scripts/validate.ts
+
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          day=$(date -u +%F)
+          branch="link-check/$day-$GITHUB_RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data lists README.md SOURCES.md
+          git commit -m "Link check $day"
+          git push origin "$branch"
+          if gh pr create --base "$GITHUB_REF_NAME" --head "$branch" --title "Link check $day" --body-file link-check-report.md; then
+            exit 0
+          fi
+          # The repository setting "Allow GitHub Actions to create and approve pull requests" is off.
+          # The branch is pushed, so say where it is instead of failing silently.
+          {
+            echo "The monthly link check pushed its results to the branch \`$branch\`, but GitHub Actions is not allowed to open pull requests in this repository."
+            echo
+            echo "Open one here: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$GITHUB_REF_NAME...$branch?expand=1"
+            echo
+            echo "To let the workflow open it next time: Settings, Actions, General, Workflow permissions, \"Allow GitHub Actions to create and approve pull requests\"."
+            echo
+            cat link-check-report.md
+          } > link-check-issue.md
+          gh issue create --title "Link check $day: results are on a branch" --body-file link-check-issue.md
