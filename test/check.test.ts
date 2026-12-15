@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 import { after, before, test } from "node:test";
-import { checkAll, get, judge, report, site } from "../scripts/check-links.ts";
+import { checkAll, get, judge, parseOptions, report, site } from "../scripts/check-links.ts";
 import type { Fetched } from "../scripts/check-links.ts";
 import type { Directory } from "../src/types.ts";
 
@@ -143,4 +143,24 @@ test("checkAll: rows on one host are asked one after another", async () => {
   most = 0;
   await checkAll(spread, { fetcher, hostDelayMs: 0, concurrency: 4 });
   assert.equal(most, 4);
+});
+
+test("parseOptions: reads the documented flags", () => {
+  assert.deepEqual(parseOptions([]), { id: undefined, limit: 0, concurrency: 10, timeoutMs: 15000, report: undefined, dryRun: false });
+  assert.deepEqual(parseOptions(["--limit", "50", "--concurrency", "4", "--timeout", "9000", "--report", "r.md", "--dry-run"]), { id: undefined, limit: 50, concurrency: 4, timeoutMs: 9000, report: "r.md", dryRun: true });
+  assert.equal(parseOptions(["--id", "example-com"]).id, "example-com");
+});
+
+test("parseOptions: a mistyped flag or number stops the run instead of changing every row", () => {
+  // A NaN timeout used to make every request fail, and the run then wrote "failing" over the whole CSV.
+  for (const bad of [["--timeout", "abc"], ["--limit", "-5"], ["--limit", "1.5"], ["--concurrency", "0"], ["--concurrency", "x"], ["--limit"], ["--id"], ["--report"], ["--limt", "50"], ["--dry-run", "yes"], ["--id", "--dry-run"]]) {
+    assert.throws(() => parseOptions(bad), /--|Unknown|needs/, bad.join(" "));
+  }
+});
+
+test("report: names and addresses that contain table or link characters cannot break the table", () => {
+  const odd = { ...row("odd", "https://example.com/a_(b)"), name: "Odd [name] | with <tags>" };
+  const text = report([{ ...odd, status: "failing" }], [{ row: odd, before: "alive", verdict: { status: "failing", reason: "page gone (HTTP 404)" }, code: 404 }], "2026-12-15");
+  const line = text.split("\n").find((l) => l.includes("`odd`")) ?? "";
+  assert.ok(line.startsWith("| [Odd \\[name\\] \\| with &lt;tags>](https://example.com/a_%28b%29) |"), line);
 });

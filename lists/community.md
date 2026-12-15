@@ -49,7 +49,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Devpost](https://devpost.com/) | [page](https://devpost.com/software/new) | post | free | ? | blocked | 2026-12-14 |
 | [Differ](https://differ.blog/) | [page](https://differ.blog/) | post | free | ? | alive | 2026-12-14 |
 | [Digg](https://digg.com/) | [page](https://digg.com/) | post | free | ? | alive | 2026-12-14 |
-| [DigitalPoint Forums](https://forums.digitalpoint.com/) | [page](https://forums.digitalpoint.com/) | post | free | ? | failing | 2026-12-14 |
+| [DigitalPoint Forums](https://forums.digitalpoint.com/) | [page](https://forums.digitalpoint.com/) | post | free | ? | alive | 2026-12-15 |
 | [Disboard](https://disboard.org/) | [page](https://disboard.org/) | post | free | ? | blocked | 2026-12-14 |
 | [Discord Server Discovery](https://discord.com/servers) | [page](https://discord.com/servers) | post | free | ? | alive | 2026-12-14 |
 | [Discord.me](https://discord.me/) | [page](https://discord.me/) | post | free | ? | alive | 2026-12-14 |

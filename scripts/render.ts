@@ -36,8 +36,8 @@ const METHOD: Record<Directory["method"], string> = {
   unknown: "?",
 };
 
-const esc = (text: string) => text.replaceAll("\\", "\\\\").replaceAll("|", "\\|").replaceAll("[", "\\[").replaceAll("]", "\\]").replaceAll("<", "&lt;").replaceAll("\n", " ");
-const link = (url: string) => url.replaceAll(" ", "%20").replaceAll("(", "%28").replaceAll(")", "%29").replaceAll("|", "%7C");
+export const esc = (text: string) => text.replaceAll("\\", "\\\\").replaceAll("|", "\\|").replaceAll("[", "\\[").replaceAll("]", "\\]").replaceAll("<", "&lt;").replaceAll("\n", " ");
+export const link = (url: string) => url.replaceAll(" ", "%20").replaceAll("(", "%28").replaceAll(")", "%29").replaceAll("|", "%7C");
 
 function cost(r: Directory): string {
   if (r.cost === "unknown") return "?";

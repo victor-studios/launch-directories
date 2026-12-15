@@ -148,7 +148,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Recruiting Headlines](https://recruitingheadlines.com/) | [page](https://recruitingheadlines.com/contribute/) | form, no account | ? | ? | alive | 2026-12-14 |
 | [RecTech Media](https://rectechmedia.com/) | [page](https://www.rectechmedia.com/advisory) | email | ? | ? | alive | 2026-12-14 |
 | [Remote Leaf](https://remoteleaf.com/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [Remote OK](https://remoteok.com/) | [page](https://remoteok.com/company/launch) | form, no account | ? | ? | alive | 2026-12-14 |
+| [Remote OK](https://remoteok.com/) | [page](https://remoteok.com/company/launch) | form, no account | ? | ? | alive | 2026-12-15 |
 | [Remote Rocketship](https://www.remoterocketship.com/) | [page](https://www.remoterocketship.com/about-us/) | ? | ? | ? | blocked | 2026-12-14 |
 | [Remote Work Tools (awesome-remote-job)](https://github.com/lukasz-madon/awesome-remote-job) | [page](https://github.com/lukasz-madon/awesome-remote-job) | pull request | free | no | alive | 2026-12-14 |
 | [remote-jobs list](https://github.com/remoteintech/remote-jobs) | [page](https://github.com/remoteintech/remote-jobs) | pull request | free | no | alive | 2026-12-14 |
