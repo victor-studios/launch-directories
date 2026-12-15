@@ -28,7 +28,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Giveaway of the Day](https://www.giveawayoftheday.com/) | [page](https://www.giveawayoftheday.com/for-developers/) | ? | ? | ? | alive | 2026-12-14 |
 | [hoverstat.es](https://www.hoverstat.es/) | [page](https://www.hoverstat.es/submit/) | email | ? | ? | alive | 2026-12-14 |
 | [Httpster](https://httpster.net/) | [page](https://httpster.net/website/post/) | ? | ? | ? | alive | 2026-12-14 |
-| [IFTTT](https://ifttt.com/explore) |  | ? | paid (from $8.99) | ? | alive | 2026-12-14 |
+| [IFTTT](https://ifttt.ai/explore) |  | ? | paid (from $8.99) | ? | alive | 2026-12-15 |
 | [Integrately](https://integrately.com/integrations) | [page](https://integrately.com/integrations/new-york-times) | form, no account | paid ($5 shown; no free option seen on page) | ? | alive | 2026-12-14 |
 | [Landingfolio](https://www.landingfolio.com/) | [page](https://www.landingfolio.com/submit) | paid only | paid ($59 shown; no free option seen on page) | ? | alive | 2026-12-14 |
 | [ModelScope](https://www.modelscope.cn/) |  | ? | ? | ? | alive | 2026-12-14 |

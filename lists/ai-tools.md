@@ -1,6 +1,6 @@
 # AI tool directories
 
-Directories and catalogues that list AI products, agents and models. 648 places.
+Directories and catalogues that list AI products, agents and models. 640 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -40,6 +40,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AI Collection](https://www.aicollection.io/) | [page](https://www.aicollection.io/submit-tool) | form, no account | ? | no | alive | 2026-12-14 |
 | [AI Collection](https://www.thataicollection.com/) | [page](https://thataicollection.com/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [AI Corner](https://aicorner.net) | [page](https://aicorner.net/submit-tool) | ? | freemium (free option; paid $29/$99/$149/$199/$399) | ? | alive | 2026-12-14 |
+| [AI Crazy](https://aicrazy.org/) | [page](https://aicrazy.org/submit) | ? | ? | ? | alive | 2026-12-15 |
 | [AI Demos](https://aidemos.com/) |  | ? | paid (price on request) | ? | alive | 2026-12-14 |
 | [AI Dev Tools Directory](https://www.aidevtools.dev/) | [page](https://www.aidevtools.dev/submit) | form, no account | freemium (from $49) | no | alive | 2026-12-14 |
 | [AI Directories](https://www.aidirectori.es/pricing?tab=tool-submission) | [page](https://www.aidirectori.es/pricing?tab=tool-submission) | ? | freemium (free option; paid $9.99/$99) | ? | alive | 2026-12-14 |
@@ -79,7 +80,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AI Pulse](https://www.aipulse.fyi) | [page](https://www.aipulse.fyi/submit) | form, no account | free | yes | alive | 2026-12-14 |
 | [AI Register](https://ai-register.info/) | [page](https://ai-register.info/submit-ai-tool/) | form, no account | freemium (from $9.99) | yes | alive | 2026-12-14 |
 | [AI Research Directory](https://airesearch.directory/) | [page](https://airesearch.directory/submit) | ? | free | ? | alive | 2026-12-14 |
-| [AI Resource Pro](https://airesource.pro) |  | ? | ? | ? | alive | 2026-12-14 |
 | [AI Respo](https://airespo.com) | [page](https://airespo.com/submit-tool/) | account | free | yes | alive | 2026-12-14 |
 | [AI Search](https://ai-search.io/) | [page](https://ai-search.io/submit) | ? | paid (from $299) | ? | blocked | 2026-12-14 |
 | [AI Shortcut Lab](https://aishortcutlab.com/) | [page](https://aishortcutlab.com/submit-tool) | form, no account | free | no | alive | 2026-12-14 |
@@ -100,18 +100,17 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AI Tools Arena](https://aitoolsarena.com/) | [page](https://aitoolsarena.com/youtube-advertiser-inquiry-form) | ? | ? | ? | alive | 2026-12-14 |
 | [AI Tools Association](https://www.aitoolsassociation.com/) | [page](https://www.aitoolsassociation.com/submit) | ? | freemium (from $9.9) | yes | alive | 2026-12-14 |
 | [AI Tools Club](https://aitoolsclub.com/) |  | ? | paid (from $790) | ? | alive | 2026-12-14 |
-| [AI Tools Corner](https://aitoolscorner.com/) |  | ? | ? | ? | failing | 2026-12-14 |
+| [AI Tools Corner](https://aitoolscorner.com/) |  | ? | ? | ? | failing | 2026-12-15 |
 | [AI Tools Daily](https://aitoolsdaily.site/) | [page](https://aitoolsdaily.site/news/section/launch) | ? | freemium ($0.05/$10/$20/$50 paid options shown) | ? | alive | 2026-12-14 |
 | [AI Tools Directory](https://ai.keenchase.com/) | [page](https://ai.keenchase.com/en/about) | ? | ? | ? | alive | 2026-12-14 |
 | [AI Tools Directory](https://ai.vocino.com/) |  | ? | free | ? | alive | 2026-12-14 |
 | [AI Tools Directory](https://www.aitools-directory.com/) | [page](https://www.aitools-directory.com/submit-your-ai-tool-2/) | form, no account | freemium (from $49) | no | alive | 2026-12-14 |
 | [AI Tools Directory](https://aitoolsdirectory.com/) | [page](https://aitoolsdirectory.com/submit-tool) | form, no account | ? | ? | alive | 2026-12-14 |
-| [AI Tools Directory HCILAB](https://www.hcilab.org/ai-tools-directory/) | [page](https://www.hcilab.org/ai-tools-directory) | account | ? | ? | failing | 2026-12-14 |
 | [AI Tools Directory List](https://www.aitoolsdirectorylist.com/) | [page](https://www.aitoolsdirectorylist.com/my-account/registration/) | account | paid (from $29) | yes | blocked | 2026-12-14 |
 | [AI Tools Explorer](https://aitoolsexplorer.com/submit-ai-tool/) | [page](https://aitoolsexplorer.com/submit-ai-tool/) | ? | ? | ? | blocked | 2026-12-14 |
 | [AI Tools For Me](https://aitoolsforme.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [AI Tools Hub](https://richlyai.com/ai-tools/) |  | ? | ? | ? | blocked | 2026-12-14 |
-| [AI Tools ID](https://www.ai-tools.id/) |  | ? | freemium | ? | failing | 2026-12-14 |
+| [AI Tools ID](https://www.ai-tools.id/) |  | ? | freemium | ? | failing | 2026-12-15 |
 | [AI Tools India](https://aitoolsindia.in/) | [page](https://forms.gle/DtjKRFyVEyBQaraM8) | form, no account | free | ? | alive | 2026-12-14 |
 | [AI Tools Library](https://aitools.sh/) | [page](https://aitools.sh/submit-a-tool/) | form, no account | ? | no | alive | 2026-12-14 |
 | [AI Tools List](https://aitoolslist.io/) | [page](https://aitoolslist.io/submit-ai-tool/) | form, no account | ? | ? | alive | 2026-12-14 |
@@ -182,7 +181,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AIPROFIND](https://www.aiprofind.com/) | [page](https://www.aiprofind.com/join) | account | freemium (from $39) | yes | alive | 2026-12-14 |
 | [AIPURE](https://aipure.ai/) | [page](https://aipure.ai/submit) | form, no account | paid (from $69.9) | no | alive | 2026-12-14 |
 | [airehber.com.tr](https://www.airehber.com.tr/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [AISecKit](https://aiseckit.com/) | [page](https://aiseckit.com/submit) | account | free (reciprocal link/badge required) | ? | failing | 2026-12-14 |
+| [AISecKit](https://aiseckit.com/) | [page](https://aiseckit.com/submit) | account | free (reciprocal link/badge required) | ? | failing | 2026-12-15 |
 | [AIsmiley](https://aismiley.co.jp/) |  | ? | paid (price on request) | ? | alive | 2026-12-14 |
 | [AISO Tools](https://aisotools.com/submit) | [page](https://aisotools.com/submit) | form, no account | freemium (free option; paid $9/$19/$79) | no | alive | 2026-12-14 |
 | [AiSoftO](https://aisofto.com/) | [page](https://aisofto.com/submit/) | account | freemium (from $39) | ? | alive | 2026-12-14 |
@@ -216,7 +215,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AITroveX](https://aitrovex.com/) | [page](https://aitrovex.com/submit) | account | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
 | [AITrustList](https://aitrustlist.com/) | [page](https://aitrustlist.com/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
 | [AIWget](https://aiwget.com/submit) | [page](https://aiwget.com/submit) | paid only | paid ($19.9/$26.9/$29.9/$39.9 shown; no free option visible) | no | alive | 2026-12-14 |
-| [AIWikiTools](https://aiwikitools.com/) | [page](https://aiwikitools.com/submit-a-tool/) | account | ? | ? | failing | 2026-12-15 |
 | [aixplore](https://aixplore.in/) | [page](https://aixplore.in/submit_tool) | form, no account | ? | yes | alive | 2026-12-14 |
 | [AI创作导航 (CXGN)](https://www.cxgn.cn/) | [page](https://cxgn.cn/submit-zh) | form, no account | free | no | alive | 2026-12-14 |
 | [AI奥义](https://www.aoyii.com/) | [page](https://www.aoyii.com/submit/) | form, no account | free | no | alive | 2026-12-14 |
@@ -267,10 +265,10 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Best AI To](https://bestaito.com/) | [page](https://bestaito.com/submit-a-ai-tool/) | ? | freemium ($49/$79 paid options shown) | ? | alive | 2026-12-14 |
 | [Best AI Tools](https://www.bestaitools.com/) | [page](https://www.bestaitools.com/tool-suggestion-form/) | form, no account | ? | yes | alive | 2026-12-14 |
 | [Best AI Tools for That](https://bestaitoolsforthat.com/) |  | ? | freemium | ? | alive | 2026-12-14 |
-| [Best AI Tools org](https://www.best-ai-tools.org/) | [page](https://best-ai.org/submit-tool) | ? | free | ? | alive | 2026-12-14 |
 | [Best Free AI Websites](https://bestfreeaiwebsites.com/) | [page](https://bestfreeaiwebsites.com/submit-tool/) | form, no account | paid (from $150) | no | alive | 2026-12-14 |
 | [Best of AI](https://bestofai.io) | [page](https://bestofai.io/submit/) | ? | ? | ? | alive | 2026-12-14 |
 | [Best of Web](https://www.bestofweb.site) |  | ? | ? | ? | alive | 2026-12-14 |
+| [Best-AI.org](https://best-ai.org/) | [page](https://best-ai.org/submit-tool) | ? | free | ? | alive | 2026-12-15 |
 | [BestofAI](https://bestofai.com/) | [page](https://bestofai.com/new-tools) | email | freemium ($0.99/$99/$400/$800 paid options shown) | ? | alive | 2026-12-14 |
 | [BestskyTools](https://bestsky.tools/) | [page](https://bestsky.tools/submit) | account | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
 | [BestTools](https://besttools.pro/) | [page](https://besttools.pro/submit) | form, no account | paid (from $9.9) | ? | alive | 2026-12-14 |
@@ -284,10 +282,9 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [buildwithaitools.com](https://www.buildwithaitools.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [BYOKList](https://byoklist.com/) | [page](https://byoklist.com/submit) | form, no account | ? | ? | alive | 2026-12-14 |
 | [CaminhoTec](https://caminhotec.com.br/ferramentas-de-ia/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [Canopy Directory](https://www.canopydirectory.com/) |  | ? | ? | ? | alive | 2026-12-14 |
+| [Canopy Directory](https://account.canopy.education/ai-tools) |  | ? | ? | ? | alive | 2026-12-15 |
 | [Catálogo IA](http://www.catalogo-ia.com/) |  | ? | free | ? | alive | 2026-12-14 |
 | [ChatableApps](https://chatableapps.com/) | [page](https://chatableapps.com/submit) | account | freemium | ? | alive | 2026-12-14 |
-| [chataiapps](https://www.chataiapps.com/) |  | ? | ? | ? | failing | 2026-12-14 |
 | [ChatDevelopers.com](https://chatdevelopers.com) | [page](https://chatdevelopers.com/submit) | account | ? | ? | alive | 2026-12-14 |
 | [ChatGPT GPT Store and plugin directory](https://chatgpt.com/gpts) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Citdir](https://citdir.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
@@ -304,7 +301,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Cursor Directory](https://cursor.directory/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [Daily tech AI](https://www.dailytech.ai/) | [page](https://www.dailytech.ai/submit-service) | ? | ? | ? | alive | 2026-12-14 |
 | [Dang.ai](https://dang.ai/) | [page](https://dang.ai/pricing) | ? | freemium (free option; paid $19/$30/$49) | ? | alive | 2026-12-14 |
-| [DataLook.io](https://datalook.io/) | [page](https://datalook.io/contact) | form, no account | ? | no | failing | 2026-12-15 |
 | [Deeplaunch.io](https://deeplaunch.io/) | [page](https://deeplaunch.io/submit) | form, no account | free | no | alive | 2026-12-14 |
 | [Delv](https://delv.tools/) | [page](https://delv.tools/submit) | form, no account | freemium | no | alive | 2026-12-14 |
 | [Desifounder](https://desifounder.com/spotlight) |  | account | ? | ? | alive | 2026-12-14 |
@@ -339,7 +335,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [FinancesOnline](https://financesonline.com/) | [page](https://financesonline.com/add-product/) | ? | ? | yes | alive | 2026-12-14 |
 | [Find An AI Tools](https://findanaitools.com) | [page](https://findanaitools.com/s/submit) | account | free | ? | alive | 2026-12-14 |
 | [Find my AI Tool](https://findmyaitool.com/) | [page](https://findmyaitool.com/submit-tool) | account | ? | ? | alive | 2026-12-14 |
-| [FindAITools](https://findaitools.co/) |  | ? | freemium | ? | failing | 2026-12-14 |
+| [FindAITools](https://findaitools.co/) |  | ? | freemium | ? | failing | 2026-12-15 |
 | [FindHarness](https://findharness.com/) |  | ? | free | ? | alive | 2026-12-14 |
 | [FindMyAITool.io](https://findmyaitool.io/) | [page](https://findmyaitool.io/submit-ai-tool/) | ? | paid (from $49) | yes | alive | 2026-12-14 |
 | [FindToolz](https://findtoolz.com/) | [page](https://findtoolz.com/submit-tool/) | form, no account | free | no | alive | 2026-12-14 |
@@ -358,7 +354,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [FreeAI](https://www.freeai.run/) | [page](https://www.freeai.run/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
 | [Freemium AI](https://freemiumai.net/) | [page](https://freemiumai.net/get_listed/) | account | freemium (from $5) | ? | alive | 2026-12-14 |
 | [Full Stack AI](https://fullstackai.co/) | [page](https://fullstackai.co/submit-a-tool/) | form, no account | paid (from $20) | ? | alive | 2026-12-14 |
-| [Future AI Guide](https://tools.futureaiguide.com/) | [page](https://tools.futureaiguide.com/tools/create/) | ? | ? | ? | failing | 2026-12-14 |
+| [Future AI Guide](https://tools.futureaiguide.com/) | [page](https://tools.futureaiguide.com/tools/create/) | ? | ? | ? | failing | 2026-12-15 |
 | [Future AI Toolbox](https://futureaitoolbox.com/) | [page](https://futureaitoolbox.com/new-tool-form/) | form, no account | free | yes | alive | 2026-12-14 |
 | [FuturePedia](https://future-pedia.com/) | [page](https://future-pedia.com/submit-tool/) | account | ? | yes | alive | 2026-12-14 |
 | [Futurepedia](https://www.futurepedia.io/) | [page](https://www.futurepedia.io/register) | account | ? | yes | alive | 2026-12-14 |
@@ -367,7 +363,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [GenAI Works](https://genai.works/) |  | ? | paid (price on request) | ? | alive | 2026-12-14 |
 | [Genify](https://genify.dev/) | [page](https://genify.dev/submit) | account | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
 | [Get AI Tools](https://getaitools.site/) | [page](https://getaitools.site/submit) | form, no account | free | no | alive | 2026-12-14 |
-| [Get Magic Tools](https://getmagictools.com/) | [page](https://getmagictools.com/submit) | form, no account | freemium (from $9.9) | no | failing | 2026-12-14 |
 | [Getlatka](https://getlatka.com/) | [page](https://getlatka.com/saas-companies) | account | freemium ($1/$2/$3/$4 paid options shown) | ? | alive | 2026-12-14 |
 | [Gets.Tools](https://gets.tools/) | [page](https://gets.tools/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
 | [Glama](https://glama.ai/mcp/servers) | [page](https://glama.ai/advertise) | ? | ? | ? | alive | 2026-12-14 |
@@ -394,9 +389,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [HeyAIworld](https://heyaiworld.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [HiProducty](https://www.hiproducty.com/) | [page](https://www.hiproducty.com/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [HokAI](https://hokai.io/) |  | ? | paid (from $5) | ? | alive | 2026-12-14 |
-| [Hrefgo](https://hrefgo.com/) | [page](https://hrefgo.com/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [Hugging Face Spaces](https://huggingface.co/spaces) | [page](https://huggingface.co/new-space) | ? | ? | ? | alive | 2026-12-14 |
-| [Human or Not](https://www.humanornot.co/) | [page](https://www.humanornot.co/submit-tool) | form, no account | free | no | failing | 2026-12-14 |
 | [HuntifyAI](https://huntifyai.com/) | [page](https://huntifyai.com/submit) | ? | freemium (from $16.9) | ? | alive | 2026-12-14 |
 | [HuntScreens](https://huntscreens.com/) | [page](https://huntscreens.com/submit) | email | freemium (from $10) | ? | alive | 2026-12-14 |
 | [HyzenPro](https://hyzenpro.com/) | [page](https://hyzenpro.com/submit-ai-tool/) | ? | freemium (from $99) | ? | alive | 2026-12-14 |
@@ -428,7 +421,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Ledge.ai](https://ledge.ai/) | [page](https://ledge.ai/contact) | ? | ? | ? | alive | 2026-12-14 |
 | [Les IA](https://www.les-ia.fr/) | [page](https://www.les-ia.fr/connexion?callbackUrl=%2Fsoumettre) | ? | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
 | [LineZine AI Tool Directory](https://linezine.com/ai-tool-directory) | [page](https://linezine.com/list-your-tool) | email | ? | ? | alive | 2026-12-14 |
-| [listai.tools](https://listai.tools/) | [page](https://listai.tools/submit) | ? | free (reciprocal link/badge required) | ? | failing | 2026-12-14 |
+| [listai.tools](https://listai.tools/) | [page](https://listai.tools/submit) | ? | free (reciprocal link/badge required) | ? | failing | 2026-12-15 |
 | [ListBulb](https://listbulb.com/) | [page](https://listbulb.com/submit) | ? | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
 | [ListoolAI](https://listoolai.com/) | [page](https://listoolai.com/submit) | form, no account | free | no | alive | 2026-12-14 |
 | [ListYourTool](https://www.listyourtool.com/) | [page](https://www.listyourtool.com/submit-tool) | form, no account | free | no | blocked | 2026-12-14 |
@@ -437,7 +430,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [LobeHub MCP Marketplace](https://lobehub.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Look AI Tools](https://lookaitools.com/) | [page](https://lookaitools.com/submission-service/) | ? | ? | ? | alive | 2026-12-14 |
 | [Mad Genius](https://madgenius.co/) | [page](https://madgenius.co/submit) | ? | paid (from $69.99) | ? | alive | 2026-12-14 |
-| [MadeWithStack](https://www.madewithstack.com/) | [page](https://www.madewithstack.com/submit) | form, no account | free (reciprocal link/badge required) | no | failing | 2026-12-14 |
+| [MadeWithStack](https://www.madewithstack.com/) | [page](https://www.madewithstack.com/submit) | form, no account | free (reciprocal link/badge required) | no | failing | 2026-12-15 |
 | [Makerlist.io](https://makerlist.io) | [page](https://makerlist.io/submit) | account | ? | yes | alive | 2026-12-14 |
 | [ManyTools.ai](https://manytools.ai/) | [page](https://manytools.ai/submit-tool/) | ? | ? | ? | alive | 2026-12-14 |
 | [MaxAEO](https://maxaeo.ai/ai-tools/) | [page](https://maxaeo.ai/ai-tools/submit/) | form, no account | free | no | alive | 2026-12-14 |
@@ -467,6 +460,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [NeonRev](https://www.neonrev.com/) | [page](https://www.neonrev.com/advertise/) | ? | ? | yes | alive | 2026-12-14 |
 | [NeuroFolder](https://neurofolder.com/) |  | ? | paid (from $110) | ? | alive | 2026-12-14 |
 | [NewTools.site](https://newtools.site/) | [page](https://newtools.site/submit) | account | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
+| [Next AI Tool](https://nextaitool.com/) |  | ? | ? | ? | alive | 2026-12-15 |
 | [Next Vibe AI](https://nextvibeai.uk/) | [page](https://nextvibeai.uk/submit) | form, no account | paid | no | alive | 2026-12-14 |
 | [Next Week AI](https://nextweekai.com/) | [page](https://nextweekai.com/submit/) | form, no account | free | no | alive | 2026-12-14 |
 | [NextGenTools](https://nextgentools.me/) | [page](https://nextgentools.me/submit-your-tool) | form, no account | freemium (from $59) | ? | alive | 2026-12-14 |
@@ -488,7 +482,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [PerfectStack.ai](https://perfectstack.ai/) | [page](https://perfectstack.ai/submit) | ? | paid (price on request) | ? | alive | 2026-12-14 |
 | [PickApps](https://pickapps.org/) | [page](https://pickapps.org/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
 | [PluginMarketplace.ai](https://pluginmarketplace.ai/) | [page](https://pluginmarketplace.ai/submit) | form, no account | ? | no | alive | 2026-12-14 |
-| [Poe](https://poe.com/) |  | ? | ? | ? | failing | 2026-12-14 |
+| [Poe](https://poe.com/) |  | ? | ? | ? | blocked | 2026-12-15 |
 | [Popular AI Tools](https://popularaitools.ai/) | [page](https://popularaitools.ai/submit-a-tool) | email | free | ? | alive | 2026-12-14 |
 | [PopWebTools](https://www.popwebtools.com/) | [page](https://www.popwebtools.com/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
 | [Power Up Tools](https://poweruptools.com/) | [page](https://poweruptools.com/get-started) | account | ? | ? | alive | 2026-12-14 |
@@ -546,14 +540,12 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [ThatsMyAI](https://thatsmy.ai/) | [page](https://thatsmy.ai/submit-tool) | form, no account | freemium (free option; paid $49.99/$99.99) | no | alive | 2026-12-14 |
 | [The Agents Index](https://theagentsindex.com/submit) | [page](https://theagentsindex.com/submit) | account | freemium (free option; paid $29/$39) | ? | alive | 2026-12-14 |
 | [The AI Navigator](https://www.theainavigator.com/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [The AI Tools Index](https://theaitoolsindex.com/) | [page](https://theaitoolsindex.com/submit) | form, no account | free (reciprocal link/badge required) | no | failing | 2026-12-14 |
-| [The Al Generation](https://www.theaigeneration.com/) | [page](https://www.theaigeneration.com/add/) | account | ? | ? | failing | 2026-12-14 |
+| [The Al Generation](https://www.theaigeneration.com/) | [page](https://www.theaigeneration.com/add/) | account | ? | ? | failing | 2026-12-15 |
 | [The Hack Stack](https://thehackstack.com/) | [page](https://thehackstack.com/register) | account | free | ? | alive | 2026-12-14 |
 | [The Key Tools](https://thekeytools.com/) | [page](https://thekeytools.com/get-started) | account | ? | ? | alive | 2026-12-14 |
 | [The List](https://thelist.design/) | [page](https://thelist.design/submit) | ? | free | ? | alive | 2026-12-15 |
 | [The Master of AI](https://themasterofai.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [The Next AI](https://www.thenextai.com/) | [page](https://www.thenextai.com/submit-ai-tool/) | ? | freemium (from $199) | yes | alive | 2026-12-14 |
-| [The Next AI Tool](https://thenextaitool.com) |  | ? | ? | ? | alive | 2026-12-14 |
 | [The Rundown AI](https://www.therundown.ai/) | [page](https://www.therundown.ai/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [The Tool Bus](https://www.thetoolbus.ai/) | [page](https://www.thetoolbus.ai/ai-tools/submit) | form, no account | freemium | yes | alive | 2026-12-14 |
 | [The Top AI Tools](https://www.thetopaitools.com/) | [page](https://www.thetopaitools.com/submit) | account | freemium (from $13) | yes | alive | 2026-12-14 |
@@ -590,9 +582,9 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [ToolListed](https://www.toollisted.com/) | [page](https://www.toollisted.com/submit) | account | free (reciprocal link/badge required) | ? | alive | 2026-12-14 |
 | [ToolNav AI](https://toolnav.ai/) | [page](https://toolnav.ai/submit) | account | ? | ? | alive | 2026-12-14 |
 | [Toolnest](https://toolnest.ai/) | [page](https://toolnest.ai/submit-tool) | account | freemium | ? | alive | 2026-12-14 |
-| [ToolPasta by Robopost](https://toolpasta.com/) | [page](https://robopost.app/en/toolpasta/submit) | paid only | paid ($29/$149 shown; no free option visible) | ? | alive | 2026-12-14 |
+| [ToolPasta by Robopost](https://robopost.app/en/toolpasta) | [page](https://robopost.app/en/toolpasta/submit) | paid only | paid ($29/$149 shown; no free option visible) | ? | alive | 2026-12-15 |
 | [Toolplate](https://toolplateai.io/) | [page](https://toolplateai.io/submit-tool) | ? | freemium | ? | alive | 2026-12-14 |
-| [Tools](https://tools.so/) |  | ? | ? | ? | failing | 2026-12-14 |
+| [Tools](https://tools.so/) |  | ? | ? | ? | failing | 2026-12-15 |
 | [Tools AI Online](https://www.tools-ai.online/) | [page](https://www.tools-ai.online/tool-submit) | form, no account | freemium (from $5) | yes | alive | 2026-12-14 |
 | [ToolsAIApp](https://toolsaiapp.com/) | [page](https://toolsaiapp.com/submit-your-ai-tool/) | account | freemium (from $29) | yes | alive | 2026-12-14 |
 | [ToolsApp](https://toolsapp.cc/) | [page](https://toolsapp.cc/submit) | form, no account | free | no | alive | 2026-12-14 |

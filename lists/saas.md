@@ -1,6 +1,6 @@
 # SaaS and software directories
 
-Software catalogues, review sites and SaaS marketplaces. 102 places.
+Software catalogues, review sites and SaaS marketplaces. 101 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -24,7 +24,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [CompareCamp](https://comparecamp.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [ConfettiSaaS](https://confettisaas.com/) | [page](https://confettisaas.com/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [CrowdReviews.com](https://www.crowdreviews.com/) |  | account | free | ? | alive | 2026-12-14 |
-| [CrozDesk](https://vendor.crozdesk.com/user/signup) | [page](https://vendor.crozdesk.com/user/signup) | account | ? | ? | alive | 2026-12-14 |
+| [CrozDesk](https://vendor.revleads.com/signup) | [page](https://vendor.revleads.com/signup) | account | ? | ? | alive | 2026-12-15 |
 | [Cuspera](https://www.cuspera.com/) | [page](https://www.cuspera.com/vendors) | form, no account | free | no | alive | 2026-12-14 |
 | [DealMirror](https://dealmirror.com/) | [page](https://dealmirror.com/product-deal-request/) | account | freemium | yes | alive | 2026-12-14 |
 | [directree](https://www.directree.io/) | [page](https://www.directree.io/submit) | account | free | ? | alive | 2026-12-14 |
@@ -51,7 +51,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [opensourcealternative.to](https://opensourcealternative.to/) | [page](https://opensourcealternative.to/submit) | form, no account | freemium ($29 paid options shown) | no | alive | 2026-12-14 |
 | [osalt.com](https://osalt.com/) | [page](https://osalt.com/search?e=submit) | ? | freemium | yes | alive | 2026-12-14 |
 | [PeerSpot](https://company.peerspot.com/) | [page](https://company.peerspot.com/why-peerspot/for-vendors) | email | free | ? | alive | 2026-12-14 |
-| [Prodpapa](https://www.prodpapa.com/) | [page](https://www.prodpapa.com/submit) | ? | paid | ? | failing | 2026-12-15 |
 | [Product Inspire](https://www.productinspire.com/) | [page](https://www.productinspire.com/register) | account | freemium | ? | alive | 2026-12-14 |
 | [ProvenExpert](https://www.provenexpert.com/) | [page](https://www.provenexpert.com/en-us/register/) | account | free | ? | alive | 2026-12-14 |
 | [Rank in Public](https://rankinpublic.xyz/) | [page](https://rankinpublic.xyz/#pricing) | ? | freemium | ? | alive | 2026-12-14 |
@@ -76,11 +75,11 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [SaaSHub](https://www.saashub.com/) | [page](https://www.saashub.com/submit) | ? | ? | ? | blocked | 2026-12-14 |
 | [SaasList](https://saaslist.com/) | [page](https://saaslist.com/contact-us/) | form, no account | ? | ? | alive | 2026-12-14 |
 | [SaaSPirate](https://saaspirate.com/) | [page](https://saaspirate.com/submit-a-deal/) | account | ? | yes | alive | 2026-12-14 |
-| [SaasRow](https://saasrow.com/) | [page](https://saasrow.com/submit) | ? | freemium (free option; paid $1.6) | ? | alive | 2026-12-14 |
+| [SaasRow](https://saasrow.pwa.pit.world/) | [page](https://saasrow.pwa.pit.world/submit) | ? | freemium (free option; paid $1.6) | ? | alive | 2026-12-15 |
 | [SaaSTrac](https://saastrac.com/) | [page](https://aiagents.saastrac.com/submit-your-ai-agent/) | form, no account | ? | no | alive | 2026-12-14 |
 | [SaaSworthy](https://www.saasworthy.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [saaszilla.co](https://saaszilla.co/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [SelectHub](https://pmo.selecthub.com/) | [page](https://pmo.selecthub.com/claim-your-product/) | ? | free | ? | failing | 2026-12-14 |
+| [SelectHub](https://pmo.selecthub.com/claim-your-product/) | [page](https://pmo.selecthub.com/claim-your-product/) | ? | free | ? | alive | 2026-12-15 |
 | [Serchen](https://www.serchen.com/) | [page](https://www.serchen.com/get-listed/) | ? | free | ? | blocked | 2026-12-14 |
 | [SmartCustomer (formerly Sitejabber)](https://www.smartcustomer.com/) | [page](https://www.smartcustomer.com/contact-us) | ? | free | yes | alive | 2026-12-14 |
 | [Software Advice](https://www.softwareadvice.com/vendors/) | [page](https://www.softwareadvice.com/vendors/) | ? | ? | ? | blocked | 2026-12-14 |

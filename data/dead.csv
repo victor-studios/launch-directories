@@ -96,6 +96,19 @@ TrustedBy,https://www.trustedby.ai/,,no_response: curl: (28) Operation timed out
 TrustList,https://www.trustlist.ai/,,no_response: curl: (60) SSL certificate problem: certificate has expired More details here: https://cur,2026-10-10,github:best-of-ai/ai-directories
 Vator,https://www.vator.tv/,200,site replaced by a Substack newsletter,2026-10-10,github:mmccaff/PlacesToPostYourStartup
 Victrays,https://www.Victrays.com/,,no_response: curl: (35) LibreSSL/3.3.6: error:1404B458:SSL routines:ST_CONNECT:tlsv1 unrecognized name,2026-10-10,github:best-of-ai/ai-directories
-Wellfound,https://wellfound.com/,200,duplicate: resolves to already-listed AngelList,2026-10-10,github:best-directories/product-hunt-alternatives
 Ycombinator,https://news.ycombinator.com/,200,duplicate: resolves to already-listed Show HN,2026-10-10,github:mmccaff/PlacesToPostYourStartup
 Yet Another AI Tool Directory,https://yaatd.com/,200,blank page served (no content),2026-10-10,github:best-of-ai/ai-directories
+AIWikiTools,https://aiwikitools.com/,200,hosting account suspended: the site and submit page redirect to cgi-sys/suspendedpage.cgi,2026-12-15,listaify
+DataLook.io,https://datalook.io/,200,domain registration expired (Namecheap renewal page),2026-12-15,github:best-of-ai/ai-directories
+DodoMRR,https://www.dodomrr.com/,200,domain registration expired (Namecheap renewal page),2026-12-15,github:mmmmingos/where-to-submit-your-startup
+Prodpapa,https://www.prodpapa.com/,200,domain registration expired (Namecheap renewal page),2026-12-15,github:mmmmingos/where-to-submit-your-startup
+Ship or Die,https://shipordie.club/,,domain has no address record (no A or AAAA answer from 1.1.1.1),2026-12-15,github:mmmmingos/where-to-submit-your-startup
+chataiapps,https://www.chataiapps.com/,404,site gone: Vercel answers 404 DEPLOYMENT_NOT_FOUND,2026-12-15,github:mmmmingos/where-to-submit-your-startup
+StartupStats,https://startupstats.com/,404,site gone: Netlify answers 404 Site not found,2026-12-15,own
+Get Magic Tools,https://getmagictools.com/,404,home page and submit page answer 404 (also on 2026-12-14),2026-12-15,listaify
+The AI Tools Index,https://theaitoolsindex.com/,404,home page and submit page answer 404 (also on 2026-12-14),2026-12-15,listaify
+Human or Not,https://www.humanornot.co/,404,home page and submit page answer 404 (also on 2026-12-14),2026-12-15,listaify;github:iAmCorey/awesome-ai-directory
+AndroidAppsReview,https://www.androidappsreview.com/,404,home page and submit page answer 404 (also on 2026-12-14),2026-12-15,own
+AI Tools Directory HCILAB,https://www.hcilab.org/ai-tools-directory/,404,"AI Tools Directory page answers 404, also from the site menu link; hcilab.org itself answers",2026-12-15,github:man0l/ai-directories
+AI Resource Pro,https://airesource.pro,200,"redirects to airesourcepro.com, now a tutorial site with no tool directory or submit page",2026-12-15,github:best-of-ai/ai-directories
+State of Tech,https://stateoftech.net/advertise?submit-an-app-for-review,200,"redirects to howiusethis.com, a tech review blog with no app submission page",2026-12-15,github:mmccaff/PlacesToPostYourStartup
