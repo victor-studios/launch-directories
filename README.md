@@ -105,6 +105,7 @@ Run it yourself with Node 22.18 or newer, with nothing to install:
 ```sh
 node scripts/check-links.ts --limit 50 --dry-run   # check the 50 rows that were checked longest ago, change nothing
 node scripts/check-links.ts --id producthunt-com   # check one row and update it
+node scripts/check-links.ts --status failing       # re-check only the rows that are failing now (also alive or blocked)
 node scripts/check-links.ts                        # check everything and update the CSV
 node scripts/render.ts                             # regenerate lists/ and the tables in the README
 node scripts/validate.ts                           # check every rule the data must meet

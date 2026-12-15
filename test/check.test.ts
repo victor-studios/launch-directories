@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 import { after, before, test } from "node:test";
-import { checkAll, get, judge, parseOptions, report, site } from "../scripts/check-links.ts";
+import { checkAll, get, judge, parseOptions, pick, report, site } from "../scripts/check-links.ts";
 import type { Fetched } from "../scripts/check-links.ts";
 import type { Directory } from "../src/types.ts";
 
@@ -146,8 +146,9 @@ test("checkAll: rows on one host are asked one after another", async () => {
 });
 
 test("parseOptions: reads the documented flags", () => {
-  assert.deepEqual(parseOptions([]), { id: undefined, limit: 0, concurrency: 10, timeoutMs: 15000, report: undefined, dryRun: false });
-  assert.deepEqual(parseOptions(["--limit", "50", "--concurrency", "4", "--timeout", "9000", "--report", "r.md", "--dry-run"]), { id: undefined, limit: 50, concurrency: 4, timeoutMs: 9000, report: "r.md", dryRun: true });
+  assert.deepEqual(parseOptions([]), { id: undefined, limit: 0, status: undefined, concurrency: 10, timeoutMs: 15000, report: undefined, dryRun: false });
+  assert.deepEqual(parseOptions(["--limit", "50", "--concurrency", "4", "--timeout", "9000", "--report", "r.md", "--dry-run"]), { id: undefined, limit: 50, status: undefined, concurrency: 4, timeoutMs: 9000, report: "r.md", dryRun: true });
+  assert.deepEqual(parseOptions(["--status", "failing", "--limit", "5"]).status, "failing");
   assert.equal(parseOptions(["--id", "example-com"]).id, "example-com");
 });
 
@@ -163,4 +164,38 @@ test("report: names and addresses that contain table or link characters cannot b
   const text = report([{ ...odd, status: "failing" }], [{ row: odd, before: "alive", verdict: { status: "failing", reason: "page gone (HTTP 404)" }, code: 404 }], "2026-12-15");
   const line = text.split("\n").find((l) => l.includes("`odd`")) ?? "";
   assert.ok(line.startsWith("| [Odd \\[name\\] \\| with &lt;tags>](https://example.com/a_%28b%29) |"), line);
+});
+
+const dated = (id: string, status: Directory["status"], checked_at: string): Directory => ({ ...row(id, `https://${id}.example/`, status), checked_at });
+const rows = [dated("a", "alive", "2026-12-01"), dated("b", "failing", "2026-12-03"), dated("c", "blocked", "2026-11-01"), dated("d", "failing", "2026-11-20"), dated("e", "failing", "2026-12-02")];
+const ids = (list: readonly Directory[]) => list.map((r) => r.id);
+
+test("pick: no options means every row, in file order", () => {
+  assert.deepEqual(ids(pick(rows)), ["a", "b", "c", "d", "e"]);
+});
+
+test("pick: status keeps only the rows with that status", () => {
+  assert.deepEqual(ids(pick(rows, { status: "failing" })), ["b", "d", "e"]);
+  assert.deepEqual(ids(pick(rows, { status: "blocked" })), ["c"]);
+});
+
+test("pick: status with limit filters first, then takes the rows checked longest ago", () => {
+  assert.deepEqual(ids(pick(rows, { status: "failing", limit: 2 })), ["d", "e"]);
+  assert.deepEqual(ids(pick(rows, { limit: 2 })), ["c", "d"]);
+});
+
+test("pick: id picks one row", () => {
+  assert.deepEqual(ids(pick(rows, { id: "c" })), ["c"]);
+  assert.deepEqual(pick(rows, { id: "nope" }), []);
+});
+
+test("pick: an unknown status stops with the allowed values", () => {
+  assert.throws(() => pick(rows, { status: "dead" as Directory["status"] }), /--status must be one of alive, blocked, failing, got "dead"/);
+  assert.throws(() => parseOptions(["--status", "dead"]), /--status must be one of alive, blocked, failing/);
+  assert.throws(() => parseOptions(["--status"]), /--status needs a value/);
+});
+
+test("pick: id together with status is refused", () => {
+  assert.throws(() => pick(rows, { id: "b", status: "failing" }), /--id and --status cannot be used together/);
+  assert.throws(() => parseOptions(["--id", "b", "--status", "failing"]), /--id and --status cannot be used together/);
 });

@@ -3,12 +3,16 @@
  * Link check. Sends one read-only GET per row (two when the first fails), then writes `status`, `http_status`
  * and `checked_at` back to data/directories.csv. It never submits a form, signs in or posts anything.
  *
- *   node scripts/check-links.ts [--id ROW_ID | --limit N] [--concurrency N] [--timeout MS] [--report FILE] [--dry-run]
+ *   node scripts/check-links.ts [--id ROW_ID | [--status alive|blocked|failing] [--limit N]] [--concurrency N] [--timeout MS] [--report FILE] [--dry-run]
+ *
+ * --status keeps only the rows whose current status matches, for example `--status failing` after a monthly run
+ * to see which places came back. With --limit as well, it filters first and then takes the N checked longest ago.
  *
  * A row is never deleted or moved to the dead list here: `failing` is a flag for a person to look at.
  */
 import { writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { STATUSES } from "../src/types.ts";
 import type { Directory, Status } from "../src/types.ts";
 import { readDirectories, writeDirectories } from "./data.ts";
 import { esc, link } from "./render.ts";
@@ -238,6 +242,8 @@ export interface Options {
   id: string | undefined;
   /** Check only this many rows, the ones checked longest ago. 0 means all. */
   limit: number;
+  /** Check only rows whose current status is this one. */
+  status: Status | undefined;
   concurrency: number;
   timeoutMs: number;
   report: string | undefined;
@@ -246,7 +252,7 @@ export interface Options {
 
 /** Reads the command line. Throws on anything it does not understand, so a typo cannot change the data. */
 export function parseOptions(argv: readonly string[]): Options {
-  const options: Options = { id: undefined, limit: 0, concurrency: 10, timeoutMs: 15000, report: undefined, dryRun: false };
+  const options: Options = { id: undefined, limit: 0, status: undefined, concurrency: 10, timeoutMs: 15000, report: undefined, dryRun: false };
   const number = (flag: string, value: string | undefined): number => {
     const n = Number(value);
     if (value === undefined || value.trim() === "" || !Number.isInteger(n) || n < 1) throw new Error(`${flag} needs a whole number of 1 or more, got ${value === undefined ? "nothing" : `"${value}"`}`);
@@ -262,22 +268,45 @@ export function parseOptions(argv: readonly string[]): Options {
     else if (flag === "--id") options.id = text(flag, argv[++i]);
     else if (flag === "--report") options.report = text(flag, argv[++i]);
     else if (flag === "--limit") options.limit = number(flag, argv[++i]);
+    else if (flag === "--status") options.status = status(text(flag, argv[++i]));
     else if (flag === "--concurrency") options.concurrency = number(flag, argv[++i]);
     else if (flag === "--timeout") options.timeoutMs = number(flag, argv[++i]);
     else throw new Error(`Unknown option "${flag}"`);
   }
+  if (options.id !== undefined && options.status !== undefined) throw new Error("--id and --status cannot be used together");
   return options;
+}
+
+function status(value: string): Status {
+  if (!(STATUSES as readonly string[]).includes(value)) throw new Error(`--status must be one of ${STATUSES.join(", ")}, got "${value}"`);
+  return value as Status;
+}
+
+/**
+ * Chooses the rows to check: one row by `id`, or the rows with `status` (all statuses when not set),
+ * of which the `limit` checked longest ago (all when 0). `id` cannot be combined with `status`.
+ */
+export function pick(rows: readonly Directory[], options: Partial<Pick<Options, "id" | "limit" | "status">> = {}): Directory[] {
+  const { id, limit = 0, status: wanted } = options;
+  if (wanted !== undefined) status(wanted);
+  if (id !== undefined) {
+    if (wanted !== undefined) throw new Error("--id and --status cannot be used together");
+    return rows.filter((r) => r.id === id);
+  }
+  const matching = wanted ? rows.filter((r) => r.status === wanted) : [...rows];
+  if (limit <= 0) return matching;
+  // With a limit, take the rows checked longest ago, so repeated small runs work through the list.
+  const oldestFirst = [...matching].sort((a, b) => (a.checked_at < b.checked_at ? -1 : a.checked_at > b.checked_at ? 1 : 0));
+  return oldestFirst.slice(0, limit);
 }
 
 async function main(): Promise<void> {
   const options = parseOptions(process.argv.slice(2));
   const all = readDirectories();
   const today = new Date().toISOString().slice(0, 10);
-  // With a limit, take the rows checked longest ago, so repeated small runs work through the list.
-  const oldestFirst = [...all].sort((a, b) => (a.checked_at < b.checked_at ? -1 : a.checked_at > b.checked_at ? 1 : 0));
-  const { id, limit } = options;
-  const picked = id ? all.filter((r) => r.id === id) : limit > 0 ? oldestFirst.slice(0, limit) : all;
-  if (picked.length === 0) throw new Error(id ? `No row has the id "${id}"` : "Nothing to check");
+  const { id, limit, status: wanted } = options;
+  const picked = pick(all, { id, limit, status: wanted });
+  if (picked.length === 0) throw new Error(id ? `No row has the id "${id}"` : wanted ? `No row has the status "${wanted}"` : "Nothing to check");
   let last = 0;
   const { rows: fresh, changes } = await checkAll(picked, {
     concurrency: options.concurrency,
