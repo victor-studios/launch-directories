@@ -1,6 +1,6 @@
 # Communities
 
-Subreddits, forums, Fediverse instances and chat servers. Read the rules before you post. 221 places.
+Subreddits, forums, Fediverse instances and chat servers. Read the rules before you post. 220 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -33,7 +33,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AndroidPIT DE / Android-Hilfe](https://www.android-hilfe.de/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [Appinn forum](https://meta.appinn.net/) | [page](https://meta.appinn.net/) | post | free | ? | alive | 2026-12-14 |
 | [Beehaw](https://beehaw.org/) | [page](https://beehaw.org/) | post | free | ? | alive | 2026-12-14 |
-| [Betabeers](https://betabeers.com/) | [page](https://betabeers.com/) | post | free | ? | failing | 2026-12-14 |
+| [Betabeers](https://betabeers.com/) | [page](https://betabeers.com/) | post | free | ? | failing | 2026-12-15 |
 | [BizSugar](https://www.bizsugar.com/) | [page](https://www.bizsugar.com/) | post | free | ? | alive | 2026-12-14 |
 | [Blognone](https://www.blognone.com/) | [page](https://www.blognone.com/) | post | free | ? | blocked | 2026-12-14 |
 | [Bluesky](https://bsky.app/) |  | post | free | ? | alive | 2026-12-14 |
@@ -42,7 +42,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [ComputerBase Forum](https://www.computerbase.de/forum/) | [page](https://www.computerbase.de/forum/) | post | free | ? | alive | 2026-12-14 |
 | [Convex Community Discord](https://discord.com/invite/convex) | [page](https://discord.com/invite/convex) | post | free | ? | alive | 2026-12-14 |
 | [Cursor Discord](https://discord.com/invite/cursor) | [page](https://discord.com/invite/cursor) | post | free | ? | alive | 2026-12-14 |
-| [Dcard](https://www.dcard.tw/) | [page](https://www.dcard.tw/) | post | free | ? | failing | 2026-12-14 |
+| [Dcard](https://www.dcard.tw/) | [page](https://www.dcard.tw/) | post | free | ? | blocked | 2026-12-15 |
 | [DEV Community](https://dev.to/) | [page](https://dev.to/new) | post | free | ? | alive | 2026-12-14 |
 | [DevDojo](https://devdojo.com/) | [page](https://devdojo.com/) | post | free | ? | alive | 2026-12-14 |
 | [Developpez](https://www.developpez.com/) | [page](https://www.developpez.com/) | post | free | ? | alive | 2026-12-14 |
@@ -86,7 +86,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [HR Open Source](https://hros.co/) | [page](https://hros.co/) | post | free | ? | blocked | 2026-12-14 |
 | [Hsoub I/O](https://io.hsoub.com/) | [page](https://io.hsoub.com/) | post | free | ? | alive | 2026-12-14 |
 | [HTML.it forum](https://forum.html.it/) | [page](https://forum.html.it/) | post | free | ? | blocked | 2026-12-14 |
-| [Indie Folio](https://indiefol.io/) |  | account | paid | ? | failing | 2026-12-14 |
+| [Indie Folio](https://indiefol.io/) |  | account | paid | ? | failing | 2026-12-15 |
 | [Indie Hackers](https://www.indiehackers.com/) |  | post | free | ? | blocked | 2026-12-14 |
 | [Indie Page](https://www.indiepa.ge/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [indieweb.social](https://indieweb.social/) | [page](https://indieweb.social/) | post | free | ? | alive | 2026-12-14 |
@@ -94,7 +94,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Juejin (掘金)](https://juejin.cn/) |  | post | free | ? | alive | 2026-12-14 |
 | [Kaskus](https://www.kaskus.co.id/) | [page](https://www.kaskus.co.id/) | post | free | ? | alive | 2026-12-14 |
 | [kbin.earth](https://kbin.earth/) | [page](https://kbin.earth/) | post | free | ? | blocked | 2026-12-14 |
-| [lablab.ai](https://lablab.ai/) | [page](https://lablab.ai/) | post | free | ? | alive | 2026-12-14 |
 | [lemmy.ca](https://lemmy.ca/) | [page](https://lemmy.ca/) | post | free | ? | alive | 2026-12-14 |
 | [lemmy.dbzer0.com](https://lemmy.dbzer0.com/) | [page](https://lemmy.dbzer0.com/) | post | free | ? | alive | 2026-12-14 |
 | [Lemmy.ml](https://lemmy.ml/) | [page](https://lemmy.ml/) | post | free | ? | alive | 2026-12-14 |
@@ -140,7 +139,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [programming.dev](https://programming.dev/) | [page](https://programming.dev/) | post | free | ? | blocked | 2026-12-14 |
 | [PromptZone](https://www.promptzone.com/) |  | post | free | ? | alive | 2026-12-14 |
 | [Qiita](https://qiita.com/) |  | post | freemium | ? | alive | 2026-12-14 |
-| [Quora Spaces](https://www.quora.com/spaces) | [page](https://www.quora.com/spaces) | post | free | ? | failing | 2026-12-14 |
+| [Quora Spaces](https://www.quora.com/spaces) | [page](https://www.quora.com/spaces) | post | free | ? | blocked | 2026-12-15 |
 | [r/AI_Agents](https://www.reddit.com/r/AI_Agents/) | [page](https://www.reddit.com/r/ai_agents/submit) | post | free | ? | alive | 2026-12-14 |
 | [r/androidapps](https://www.reddit.com/r/androidapps/) | [page](https://www.reddit.com/r/androidapps/submit) | post | free | ? | alive | 2026-12-14 |
 | [r/AndroidAppTesters](https://www.reddit.com/r/AndroidAppTesters/) | [page](https://www.reddit.com/r/AndroidAppTesters/submit) | post | free | ? | alive | 2026-12-14 |
@@ -184,7 +183,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [SaaS Club](https://saasclub.io/) | [page](https://saasclub.io/) | post | free | ? | alive | 2026-12-14 |
 | [SegmentFault](https://segmentfault.com/) | [page](https://segmentfault.com/) | post | free | ? | alive | 2026-12-14 |
 | [sh.itjust.works](https://sh.itjust.works/) | [page](https://sh.itjust.works/) | post | free | ? | blocked | 2026-12-14 |
-| [Ship or Die](https://shipordie.club/) | [page](https://shipordie.club/submit) | form, no account | paid | no | failing | 2026-12-14 |
 | [Show HN](https://news.ycombinator.com/showhn.html) | [page](https://news.ycombinator.com/submit) | post | free | ? | alive | 2026-12-14 |
 | [sigmoid.social](https://sigmoid.social/) | [page](https://sigmoid.social/) | post | free | ? | alive | 2026-12-14 |
 | [SitePoint Forums](https://www.sitepoint.com/) |  | ? | free | ? | blocked | 2026-12-14 |
@@ -197,6 +195,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Solo 独立开发者社区](https://solo.xin/) |  | post | freemium | ? | alive | 2026-12-14 |
 | [SoylentNews](https://soylentnews.org/) | [page](https://soylentnews.org/submit.pl) | post | free | ? | alive | 2026-12-14 |
 | [Standuply Slack communities list](https://standuply.com/slack-chat-groups) | [page](https://standuply.com/slack-chat-groups) | post | free | ? | alive | 2026-12-14 |
+| [Starfield Labs](https://starfieldlabs.ai/) | [page](https://starfieldlabs.ai/) | post | free | ? | alive | 2026-12-15 |
 | [Startup Grind](https://www.startupgrind.com/) | [page](https://www.startupgrind.com/) | post | free | ? | alive | 2026-12-14 |
 | [Startup School (YC)](https://www.startupschool.org/) | [page](https://www.startupschool.org/) | post | free | ? | alive | 2026-12-14 |
 | [StartupNation community](https://startupnation.com/) | [page](https://startupnation.com/) | post | free | ? | blocked | 2026-12-14 |

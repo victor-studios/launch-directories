@@ -1,6 +1,6 @@
 # Launch platforms and startup directories
 
-Product Hunt-style launch sites and general startup listings. 376 places.
+Product Hunt-style launch sites and general startup listings. 374 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -24,7 +24,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Alternative.me](https://alternative.me/) | [page](https://alternative.me/how-to/submit-software/) | ? | ? | ? | alive | 2026-12-14 |
 | [American Startups](https://americanstartups.com/) |  | ? | ? | ? | alive | 2026-12-15 |
 | [AMZ123](https://www.amz123.com/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [AngelList](https://angel.co/) |  | account | free | ? | alive | 2026-12-14 |
 | [Ant Directory](https://antdirectory.com/) | [page](https://antdirectory.com/submit) | account | freemium | ? | alive | 2026-12-14 |
 | [Appinn](https://www.appinn.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [AppRadar](https://appradar.com/) | [page](https://appradar.com/contact-us) | form, no account | ? | no | alive | 2026-12-14 |
@@ -80,7 +79,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Directory Hunt](https://directoryhunt.org/) | [page](https://directoryhunt.org/submit) | account | ? | ? | alive | 2026-12-14 |
 | [Dirs.cc](https://dirs.cc/) | [page](https://dirs.cc/submit) | account | free | ? | alive | 2026-12-14 |
 | [Disrupt Africa](https://disruptafrica.com/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [DodoMRR](https://www.dodomrr.com/) |  | ? | freemium | ? | failing | 2026-12-15 |
 | [Dutchcowboys](https://www.dutchcowboys.nl/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [early.tools](https://www.early.tools/) | [page](https://www.early.tools/submit) | form, no account | freemium ($19/$99/$199 paid options shown) | no | alive | 2026-12-14 |
 | [eBool](https://www.ebool.com/submit) | [page](https://www.ebool.com/submit) | ? | ? | ? | blocked | 2026-12-14 |
@@ -135,7 +133,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [INSIDE](https://www.inside.com.tw/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [iPlaySoft](https://www.iplaysoft.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [It's LaunchDay](https://www.itslaunchday.com/) | [page](https://www.itslaunchday.com/submit-product) | paid only | paid ($99 shown; no free option seen on page) | ? | alive | 2026-12-14 |
-| [ITreview](https://www.itreview.jp/) |  | ? | ? | ? | failing | 2026-12-14 |
+| [ITreview](https://www.itreview.jp/) |  | ? | ? | ? | failing | 2026-12-15 |
 | [Jumpstart Magazine](https://www.jumpstartmag.com/) | [page](https://www.jumpstartmag.com/submit-an-article-1/) | form, no account | ? | yes | alive | 2026-12-14 |
 | [JustLaunched](https://justlaunched.fyi/submit) | [page](https://justlaunched.fyi/submit) | form, no account | ? | no | alive | 2026-12-14 |
 | [KoreaTechDesk](https://koreatechdesk.com/) | [page](https://koreatechdesk.com/submit-company-profile) | ? | ? | yes | alive | 2026-12-15 |
@@ -233,7 +231,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Ship with No-Code](https://www.shno.co/) | [page](https://tally.so/r/3xMxZ9) | form, no account | paid | ? | alive | 2026-12-14 |
 | [ShipBoost](https://shipboost.io/submit) | [page](https://shipboost.io/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [Shipybara](https://shipybara.com/projects/submit) | [page](https://shipybara.com/projects/submit) | account | ? | ? | alive | 2026-12-14 |
-| [ShowStartup](https://showstartup.sahilkhan.xyz/) |  | ? | ? | ? | alive | 2026-12-14 |
+| [ShowStartup](https://showstartup.com/) |  | ? | ? | ? | alive | 2026-12-15 |
 | [Side Project Stack](https://sideprojectstack.com) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [Side Projectors](https://www.sideprojectors.com) | [page](https://www.sideprojectors.com/submit/type) | account | ? | ? | alive | 2026-12-14 |
 | [Sidebar](https://sidebar.io/submit) | [page](https://sidebar.io/submit) | account | ? | ? | alive | 2026-12-14 |
@@ -261,7 +259,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Startup AI Tools](https://www.startupaitools.com/) | [page](https://www.startupaitools.com/submit-ai-tools/) | ? | paid (from $6) | ? | alive | 2026-12-14 |
 | [Startup Base](https://startupbase.io/submit) | [page](https://startupbase.io/submit) | account | ? | ? | alive | 2026-12-14 |
 | [Startup Benchmarks](https://www.startupbenchmarks.com/) | [page](https://startupbenchmarks.com/get-started) | account | ? | ? | alive | 2026-12-14 |
-| [Startup Buffer](https://startupbuffer.com) |  | ? | ? | ? | failing | 2026-12-15 |
+| [Startup Buffer](https://startupbuffer.com) |  | ? | ? | ? | alive | 2026-12-15 |
 | [Startup Collections](https://startupcollections.com/) | [page](https://startupcollections.com/submit-product/) | form, no account | ? | no | alive | 2026-12-14 |
 | [STARTUP DB](https://startup-db.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Startup Europe](https://startupeurope.net/) | [page](https://startupeurope.net/dashboard) | account | free | ? | alive | 2026-12-14 |
@@ -304,7 +302,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Startups.com.br](https://startups.com.br/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [Startups.fyi](https://www.startups.fyi/) | [page](https://tally.so/r/3lOGLk) | paid only | paid ($29 shown; no free option visible) | ? | alive | 2026-12-14 |
 | [Startups.watch](https://startups.watch/) | [page](https://startups.watch/startups/new) | account | freemium | ? | alive | 2026-12-14 |
-| [StartupStats](https://startupstats.com/) |  | ? | ? | ? | failing | 2026-12-14 |
 | [StartupTalky](https://startuptalky.com/) | [page](https://docs.google.com/forms/d/e/1FAIpQLSfzV4KUc-9HMwABui31Avc_KUKeBerz9NPJA5mSbi75hJT1OA/viewform) | form, no account | ? | yes | alive | 2026-12-14 |
 | [Startupticker.ch](https://www.startupticker.ch/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [StartupTrusted](https://startuptrusted.com/) | [page](https://startuptrusted.com/submit) | account | ? | ? | alive | 2026-12-14 |
@@ -312,15 +309,14 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [StartUs Insights](https://www.startus-insights.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [startuups](https://startuups.com/) | [page](https://startuups.com/projects/submit) | account | freemium | ? | alive | 2026-12-14 |
 | [Stellar Launch](https://www.stellarlaunch.org/) | [page](https://www.stellarlaunch.org/projects/submit) | account | freemium | yes | alive | 2026-12-14 |
-| [Store.App](https://store.app/) |  | ? | ? | ? | failing | 2026-12-14 |
-| [SubmitMatic](https://submitmatic.com/submit) | [page](https://submitmatic.com/submit) | account | ? | ? | failing | 2026-12-14 |
+| [Store.App](https://store.app/) |  | ? | ? | ? | failing | 2026-12-15 |
+| [SubmitMatic](https://submitmatic.com/) |  | account | ? | ? | alive | 2026-12-15 |
 | [Super Launch](https://www.superlaun.ch/dashboard/submit) | [page](https://www.superlaun.ch/dashboard/submit) | ? | ? | ? | blocked | 2026-12-15 |
 | [Swipeline](https://swipeline.co/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [t3n](https://t3n.de/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Tabscape](https://www.tapscape.com/) | [page](https://www.tapscape.com/submit-app-review/) | paid only | paid ($99 shown; no free option visible) | ? | alive | 2026-12-14 |
 | [Tech Collective SEA](https://techcollectivesea.com/) | [page](https://techcollectivesea.com/contact/) | ? | ? | ? | alive | 2026-12-14 |
 | [Tech Directory](https://techdirectory.io/) | [page](http://techdirectory.io/get-listed) | ? | ? | ? | blocked | 2026-12-14 |
-| [Tech Map](https://thetechmap.com/) | [page](https://techmap.me/add) | email | ? | ? | alive | 2026-12-14 |
 | [Techboard](https://techboard.com.au/) | [page](https://techboard.com.au/get-listed/add-a-company/) | account | freemium | ? | alive | 2026-12-14 |
 | [TechCircle](https://www.techcircle.in/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [TechFeed](https://techfeed.io/) |  | ? | ? | ? | alive | 2026-12-14 |
@@ -335,6 +331,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [The Recursive](https://therecursive.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [The Startup Project](https://www.startupproject.org/) | [page](https://startupproject.org/submit-startup/) | form, no account | freemium ($10/$50 paid options shown) | no | alive | 2026-12-14 |
 | [The Tech Portal](https://thetechportal.com/) |  | ? | ? | ? | alive | 2026-12-14 |
+| [The TechMap](https://techmap.me/) | [page](https://techmap.me/add) | email | ? | ? | alive | 2026-12-15 |
 | [THE VC](https://thevc.kr/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Thingtesting](https://thingtesting.com/) | [page](https://thingtesting.com/submit-brand) | ? | freemium | ? | blocked | 2026-12-14 |
 | [Tiny Launch](https://www.tinylaunch.com) | [page](https://www.tinylaunch.com/submission-service) | paid only | paid ($39/$279 shown; no free option visible) | ? | alive | 2026-12-14 |
@@ -377,6 +374,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Website Hunt](https://www.websitehunt.co) | [page](https://www.websitehunt.co/accounts/my-websites/) | ? | ? | yes | alive | 2026-12-14 |
 | [Webwiki](https://www.webwiki.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [WeekHack](https://www.weekhack.com/launches/submit) | [page](https://www.weekhack.com/launches/submit) | account | ? | ? | alive | 2026-12-14 |
+| [Wellfound](https://wellfound.com/) |  | account | free | ? | alive | 2026-12-15 |
 | [What's New on the Net](https://www.whatsnewonthenet.com/) |  | email | ? | ? | alive | 2026-12-14 |
 | [WhatLaunched.Today](https://whatlaunched.today/submit) | [page](https://whatlaunched.today/submit) | account | ? | ? | alive | 2026-12-14 |
 | [Wired Business](https://wired.business/submit) | [page](https://wired.business/submit) | paid only | paid ($29 shown; no free option visible) | ? | alive | 2026-12-14 |

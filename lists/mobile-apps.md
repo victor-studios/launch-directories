@@ -1,6 +1,6 @@
 # Mobile app sites
 
-App review sites, app directories and app marketing blogs. 213 places.
+App review sites, app directories and app marketing blogs. 212 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -26,7 +26,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Android Infotech](https://www.androidinfotech.com/) | [page](https://www.androidinfotech.com/contact-us/) | form, no account | ? | ? | alive | 2026-12-14 |
 | [Android Police](https://www.androidpolice.com/) | [page](https://www.androidpolice.com/contact/) | ? | ? | yes | alive | 2026-12-14 |
 | [Android-MT](https://android-mt.ouest-france.fr/) | [page](https://android-mt.ouest-france.fr/contact) | form, no account | ? | yes | alive | 2026-12-14 |
-| [AndroidAppsReview](https://www.androidappsreview.com/) | [page](https://www.androidappsreview.com/submit-your-android-app/) | email | freemium (free option; paid $20/$59/$79/$89/$139) | ? | failing | 2026-12-14 |
 | [AndroidGuys](https://www.androidguys.com/) | [page](https://www.androidguys.com/sponsored-product-review/) | form, no account | ? | ? | alive | 2026-12-14 |
 | [AndroidPlanet](https://www.androidplanet.nl/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Androidworld.nl](https://androidworld.nl/) | [page](https://androidworld.nl/over-ons/contact/) | ? | ? | yes | alive | 2026-12-14 |
@@ -121,14 +120,13 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [iLounge](https://www.ilounge.com/) | [page](https://www.ilounge.com/index.php/news/submit-news) | account | ? | ? | alive | 2026-12-14 |
 | [iMagazine](https://imagazine.pl/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [iMore](https://www.imore.com/) | [page](https://www.imore.com/SPONSORED_LINK_URL) | ? | ? | ? | alive | 2026-12-14 |
+| [Indie App Catalog](https://indieappcatalog.com/) | [page](https://indieappcatalog.com/app/submit) | ? | ? | ? | alive | 2026-12-15 |
 | [Indie App Sales](https://indieappsales.com/) | [page](https://indieappsales.com/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [Indie App Santa](https://www.indieappsanta.com/) | [page](https://indieappsanta.com/pricing/) | ? | ? | ? | alive | 2026-12-14 |
-| [Indie Apps Catalog](https://indiecatalog.app/) | [page](https://indieappcatalog.com/app/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [Indie Dev Monday](https://indiedevmonday.com/) | [page](https://indiedevmonday.com/about) | ? | ? | ? | alive | 2026-12-14 |
 | [Indie Goodies](https://indiegoodies.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [IndieAppCircle](https://www.indieappcircle.com/) | [page](https://www.indieappcircle.com/app-review-exchange) | ? | free | ? | alive | 2026-12-14 |
 | [IndieTool](https://www.indietool.io/) |  | ? | paid | ? | alive | 2026-12-14 |
-| [Indus Appstore](https://www.indusappstore.com/) | [page](https://developer.indusappstore.com/web/) | ? | ? | ? | alive | 2026-12-14 |
 | [iOS Dev Directory](https://iosdevdirectory.com/) | [page](https://iosdevdirectory.com/contributing) | ? | ? | ? | alive | 2026-12-14 |
 | [iOS Hacker](https://ioshacker.com/) | [page](https://ioshacker.com/contact) | form, no account | ? | no | alive | 2026-12-14 |
 | [iPhon.fr](https://www.iphon.fr/) | [page](https://www.iphon.fr/contact) | ? | ? | ? | alive | 2026-12-14 |
@@ -159,7 +157,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Macworld](https://www.macworld.com/) | [page](https://www.macworld.com/about/contact) | email | ? | ? | alive | 2026-12-14 |
 | [Made with Flutter (Flutter showcase)](https://flutter.dev/showcase) |  | ? | ? | ? | alive | 2026-12-14 |
 | [MajorGeeks](https://www.majorgeeks.com/) | [page](https://www.majorgeeks.com/content/page/aboutcontact_us.html) | ? | ? | ? | alive | 2026-12-14 |
-| [Microsoft Store (Partner Center)](https://partner.microsoft.com/dashboard) | [page](https://partner.microsoft.com/dashboard) | account | ? | ? | failing | 2026-12-14 |
+| [Microsoft Store (Partner Center)](https://partner.microsoft.com/dashboard) | [page](https://partner.microsoft.com/dashboard) | account | ? | ? | failing | 2026-12-15 |
 | [Mobbin](https://mobbin.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [mobiFlip](https://www.mobiflip.de/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Mobile Marketing Reads](https://mobilemarketingreads.com/) | [page](https://www.mobilemarketingreads.com/press-releases/) | form, no account | ? | ? | alive | 2026-12-14 |
@@ -173,6 +171,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [PayOnceApps](https://payonceapps.com/) | [page](https://payonceapps.com/submit) | account | paid | ? | alive | 2026-12-14 |
 | [Phandroid](https://phandroid.com/) | [page](https://phandroid.com/tip-us/) | ? | ? | ? | alive | 2026-12-14 |
 | [PhoneArena](https://www.phonearena.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
+| [PhonePe Appstore](https://www.phonepeappstore.com/) | [page](https://developer.phonepeappstore.com/) | ? | ? | ? | alive | 2026-12-15 |
 | [Pocket Gamer](https://www.pocketgamer.com/) | [page](https://www.pocketgamer.com/tips-and-guides/) | ? | ? | ? | alive | 2026-12-14 |
 | [Pocket-lint](https://www.pocket-lint.com/) | [page](https://www.pocket-lint.com/contact/) | ? | ? | yes | alive | 2026-12-14 |
 | [PocketNow](https://pocketnow.com/) | [page](https://pocketnow.com/contact/) | ? | ? | yes | alive | 2026-12-14 |
@@ -210,7 +209,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [TidBITS](https://tidbits.com/) | [page](https://tidbits.com/category/tip/) | account | ? | ? | alive | 2026-12-14 |
 | [Tom's Guide](https://www.tomsguide.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Tools and Toys](https://toolsandtoys.net/) | [page](https://toolsandtoys.net/sponsor/) | ? | ? | ? | alive | 2026-12-14 |
-| [TouchArcade](https://toucharcade.com/) | [page](https://toucharcade.com/cdn-cgi/l/email-protection#e7c7938e9794a7938892848f869584868382c984888ad8b492858d828493dab38892848fa69584868382c2d5d7a4888993868493c2d5d7b38e9794) | ? | ? | ? | failing | 2026-12-14 |
+| [TouchArcade](https://toucharcade.com/) | [page](https://toucharcade.com/cdn-cgi/l/email-protection#e7c7938e9794a7938892848f869584868382c984888ad8b492858d828493dab38892848fa69584868382c2d5d7a4888993868493c2d5d7b38e9794) | ? | ? | ? | failing | 2026-12-15 |
 | [Trak.in](https://trak.in/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [UI Garage](https://uigarage.net/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Uptodown](https://en.uptodown.com/) |  | ? | ? | ? | alive | 2026-12-14 |

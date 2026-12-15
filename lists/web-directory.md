@@ -77,7 +77,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Reviews.io](https://www.reviews.io/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [SaaS Websites](https://saaswebsites.com/) | [page](https://saaswebsites.com/page-categories/best-contact-page-designs-inspiration/) | ? | ? | ? | blocked | 2026-12-14 |
 | [Scoop.it](https://www.scoop.it/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [Scoot](https://www.scoot.co.uk/) | [page](https://www.scoot.co.uk/contact-us) | ? | ? | ? | failing | 2026-12-14 |
+| [Scoot](https://www.scoot.co.uk/) | [page](https://www.scoot.co.uk/contact-us) | ? | ? | ? | failing | 2026-12-15 |
 | [siiimple](https://siiimple.com/) | [page](https://siiimple.com/submit/) | form, no account | ? | yes | alive | 2026-12-14 |
 | [Site Promotion Directory](https://www.sitepromotiondirectory.com/) | [page](https://www.sitepromotiondirectory.com/submit.php) | paid only | paid ($8.96 shown; no free option seen on page) | no | alive | 2026-12-14 |
 | [Site Web Directory](https://www.siteswebdirectory.com/) | [page](https://www.siteswebdirectory.com/submit.php) | form, no account | freemium | no | alive | 2026-12-14 |

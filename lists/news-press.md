@@ -1,6 +1,6 @@
 # News and press
 
-Publications and newsletters that take tips or pitches. These are editorial, not listings. 155 places.
+Publications and newsletters that take tips or pitches. These are editorial, not listings. 154 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -110,7 +110,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Startups of London](https://startupsoflondon.com/) |  | ? | ? | yes | alive | 2026-12-14 |
 | [Startups UK](https://startups.co.uk/) | [page](https://startups.co.uk/contact-us) | email | ? | yes | alive | 2026-12-14 |
 | [StartupValley News](https://www.startupvalley.news/) |  | ? | ? | ? | alive | 2026-12-14 |
-| [State of Tech](https://stateoftech.net/advertise?submit-an-app-for-review) | [page](https://stateoftech.net/advertise?submit-an-app-for-review) | ? | ? | ? | alive | 2026-12-14 |
 | [submit.co](https://submit.co/) | [page](https://tally.so/r/wgqKAO) | form, no account | ? | ? | alive | 2026-12-14 |
 | [SuperbCrew](https://www.superbcrew.com/) |  | ? | paid | ? | alive | 2026-12-14 |
 | [Superhuman AI](https://www.superhuman.ai/) |  | ? | ? | ? | blocked | 2026-12-14 |
@@ -134,7 +133,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [The Daily Upside](https://www.thedailyupside.com/) |  | ? | paid (price on request) | ? | alive | 2026-12-14 |
 | [The Deep View](https://www.thedeepview.co/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [The Hustle](https://thehustle.co/) |  | ? | free | ? | alive | 2026-12-14 |
-| [The Indianpreneur](https://theindianpreneur.com/) | [page](https://theindianpreneur.com/advertise-) | form, no account | ? | no | failing | 2026-12-14 |
+| [The Indianpreneur](https://theindianpreneur.com/) | [page](https://theindianpreneur.com/advertise-) | form, no account | ? | no | failing | 2026-12-15 |
 | [The Neuron](https://www.theneuron.ai/) |  | ? | paid (price on request) | ? | blocked | 2026-12-14 |
 | [The Next Web](https://thenextweb.com/) | [page](https://thenextweb.com/partnerships) | ? | ? | yes | alive | 2026-12-14 |
 | [The Pragmatic Engineer](https://www.pragmaticengineer.com/) |  | ? | paid (price on request) | ? | alive | 2026-12-14 |
