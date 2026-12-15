@@ -3,12 +3,12 @@
 A list of places where you can submit a startup, an app or an AI tool, kept as data. Each row says how you submit, what it costs, whether a CAPTCHA was seen, and when the link was last checked. Where a fact could not be read from the page, the row says `unknown` instead of guessing.
 
 <!-- generated:counts:start -->
-**2236 places**, link-checked on 2026-12-14. 91 more are in the [dead list](data/dead.csv).
+**2227 places**, link-checked between 2026-12-14 and 2026-12-15. 100 more are in the [dead list](data/dead.csv).
 
 | List | Places | Free | Free and paid tiers | Paid | Cost not read |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [AI tool directories](lists/ai-tools.md) | 656 | 166 | 159 | 96 | 235 |
-| [Launch platforms and startup directories](lists/general-startup.md) | 377 | 37 | 54 | 24 | 262 |
+| [AI tool directories](lists/ai-tools.md) | 648 | 166 | 158 | 94 | 230 |
+| [Launch platforms and startup directories](lists/general-startup.md) | 376 | 37 | 54 | 24 | 261 |
 | [SaaS and software directories](lists/saas.md) | 102 | 24 | 20 | 7 | 51 |
 | [Developer tool directories](lists/dev-tools.md) | 9 | 4 | 0 | 0 | 5 |
 | [Mobile app sites](lists/mobile-apps.md) | 213 | 12 | 4 | 6 | 191 |
@@ -23,10 +23,10 @@ Shortcut: [76 places with a free listing, an open form, no account and no CAPTCH
 
 What the checks could and could not read:
 
-- Link: 1879 alive, 308 blocked by a bot wall or refusal, 49 failing.
-- How to submit is known for 1128 places and unknown for 1108.
-- Cost is known for 990 and unknown for 1246.
-- Whether there is a CAPTCHA is known for 510 and unknown for 1726.
+- Link: 1882 alive, 306 blocked by a bot wall or refusal, 39 failing.
+- How to submit is known for 1124 places and unknown for 1103.
+- Cost is known for 987 and unknown for 1240.
+- Whether there is a CAPTCHA is known for 507 and unknown for 1720.
 <!-- generated:counts:end -->
 
 ## Why another list
@@ -137,4 +137,4 @@ Names and trade marks of the listed places belong to their owners. Being listed 
 
 ---
 
-Maintained by [Victor Studios](https://vstd.io). We used it to launch SYVO, XOXI and Lovii.
+Maintained by [Victor Studios](https://vstd.io).

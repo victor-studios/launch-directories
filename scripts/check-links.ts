@@ -11,6 +11,7 @@ import { writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import type { Directory, Status } from "../src/types.ts";
 import { readDirectories, writeDirectories } from "./data.ts";
+import { esc, link } from "./render.ts";
 
 /** Says what it is. Sites that refuse it are recorded as `blocked`, which is the truth. */
 export const USER_AGENT = process.env.LINK_CHECK_USER_AGENT ?? "Mozilla/5.0 (compatible; launch-directories-link-check/0.1)";
@@ -200,7 +201,7 @@ const MAX_LINES = 80;
 /** The pull-request text: what changed, and what a reviewer should do about it. */
 export function report(checked: readonly Directory[], changes: readonly Change[], today: string): string {
   const count = (s: Status) => checked.filter((r) => r.status === s).length;
-  const line = (c: Change) => `| [${c.row.name.replaceAll("|", "\\|")}](${c.row.url}) | \`${c.row.id}\` | ${c.before} | ${c.verdict.status} | ${c.verdict.reason || c.verdict.remark || ""} |`;
+  const line = (c: Change) => `| [${esc(c.row.name)}](${link(c.row.url)}) | \`${c.row.id}\` | ${c.before} | ${c.verdict.status} | ${c.verdict.reason || c.verdict.remark || ""} |`;
   const table = (title: string, list: readonly Change[], note: string) =>
     list.length === 0
       ? []
@@ -233,24 +234,54 @@ export function report(checked: readonly Directory[], changes: readonly Change[]
   ].join("\n");
 }
 
-function flag(name: string): string | undefined {
-  const i = process.argv.indexOf(`--${name}`);
-  return i === -1 ? undefined : process.argv[i + 1];
+export interface Options {
+  id: string | undefined;
+  /** Check only this many rows, the ones checked longest ago. 0 means all. */
+  limit: number;
+  concurrency: number;
+  timeoutMs: number;
+  report: string | undefined;
+  dryRun: boolean;
+}
+
+/** Reads the command line. Throws on anything it does not understand, so a typo cannot change the data. */
+export function parseOptions(argv: readonly string[]): Options {
+  const options: Options = { id: undefined, limit: 0, concurrency: 10, timeoutMs: 15000, report: undefined, dryRun: false };
+  const number = (flag: string, value: string | undefined): number => {
+    const n = Number(value);
+    if (value === undefined || value.trim() === "" || !Number.isInteger(n) || n < 1) throw new Error(`${flag} needs a whole number of 1 or more, got ${value === undefined ? "nothing" : `"${value}"`}`);
+    return n;
+  };
+  const text = (flag: string, value: string | undefined): string => {
+    if (value === undefined || value.startsWith("--")) throw new Error(`${flag} needs a value`);
+    return value;
+  };
+  for (let i = 0; i < argv.length; i++) {
+    const flag = argv[i] ?? "";
+    if (flag === "--dry-run") options.dryRun = true;
+    else if (flag === "--id") options.id = text(flag, argv[++i]);
+    else if (flag === "--report") options.report = text(flag, argv[++i]);
+    else if (flag === "--limit") options.limit = number(flag, argv[++i]);
+    else if (flag === "--concurrency") options.concurrency = number(flag, argv[++i]);
+    else if (flag === "--timeout") options.timeoutMs = number(flag, argv[++i]);
+    else throw new Error(`Unknown option "${flag}"`);
+  }
+  return options;
 }
 
 async function main(): Promise<void> {
+  const options = parseOptions(process.argv.slice(2));
   const all = readDirectories();
-  const limit = Number(flag("limit") ?? 0);
   const today = new Date().toISOString().slice(0, 10);
   // With a limit, take the rows checked longest ago, so repeated small runs work through the list.
   const oldestFirst = [...all].sort((a, b) => (a.checked_at < b.checked_at ? -1 : a.checked_at > b.checked_at ? 1 : 0));
-  const id = flag("id");
+  const { id, limit } = options;
   const picked = id ? all.filter((r) => r.id === id) : limit > 0 ? oldestFirst.slice(0, limit) : all;
   if (picked.length === 0) throw new Error(id ? `No row has the id "${id}"` : "Nothing to check");
   let last = 0;
   const { rows: fresh, changes } = await checkAll(picked, {
-    concurrency: Number(flag("concurrency") ?? 10),
-    timeoutMs: Number(flag("timeout") ?? 15000),
+    concurrency: options.concurrency,
+    timeoutMs: options.timeoutMs,
     today,
     onProgress: (done, total) => {
       if (done - last >= 100 || done === total) {
@@ -261,10 +292,16 @@ async function main(): Promise<void> {
   });
   const byId = new Map(fresh.map((r) => [r.id, r]));
   const text = report(fresh, changes, today);
-  const out = flag("report");
-  if (out) writeFileSync(out, `${text}\n`);
+  if (options.report) writeFileSync(options.report, `${text}\n`);
   else console.log(text);
-  if (!process.argv.includes("--dry-run")) writeDirectories(all.map((r) => byId.get(r.id) ?? r));
+  if (!options.dryRun) writeDirectories(all.map((r) => byId.get(r.id) ?? r));
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) await main();
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  try {
+    await main();
+  } catch (e) {
+    console.error(`check-links: ${(e as Error).message}`);
+    process.exit(1);
+  }
+}

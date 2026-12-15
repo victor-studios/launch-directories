@@ -9,7 +9,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | Place | Submit | How | Cost | CAPTCHA | Link | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | [API List](https://apilist.fun/) | [page](https://apilist.fun/new) | form, no account | ? | no | alive | 2026-12-14 |
-| [craked.dev](https://www.craked.dev/products) | [page](https://www.craked.dev/contact) | email | ? | ? | blocked | 2026-12-14 |
+| [craked.dev](https://www.craked.dev/products) | [page](https://www.craked.dev/contact) | email | ? | ? | failing | 2026-12-15 |
 | [DevElif](https://develif.com/add) | [page](https://develif.com/add) | form, no account | free | no | alive | 2026-12-14 |
 | [DevHub](https://devhub.best/) | [page](https://devhub.best/projects/submit) | account | ? | ? | alive | 2026-12-14 |
 | [DevHunt](https://devhunt.org/) | [page](https://devhunt.org/login) | account | ? | ? | alive | 2026-12-14 |

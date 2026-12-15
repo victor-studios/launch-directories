@@ -1,4 +1,5 @@
 name,url,http_status,reason,checked_at,sources
+100 AI Apps,https://100apps.org/,,no_response: curl: (6) Could not resolve host: 100apps.org (no such domain on 1.1.1.1 and 8.8.8.8),2026-12-15,github:man0l/ai-directories;github:submitaitools/Free-AI-Directories
 Agent.ai,https://agent.ai/,200,redirected to unrelated site (builderpack.com) from this network,2026-10-10,own
 AI Agents Base,https://aiagentsbase.com,404,http_404 (root 404),2026-10-10,github:best-of-ai/ai-directories
 AI Directory,https://aidirectory.wiki,,no_response: curl: (6) Could not resolve host: aidirectory.wiki,2026-10-10,github:best-of-ai/ai-directories
@@ -7,6 +8,7 @@ AI PEDIA HUB,https://aipediahub.com/,200,blank page served (no content),2026-10-
 AI Scout,https://aiscout.net/,,http_520 (root 520),2026-10-10,own
 AI Search Visibility & Optimization Tools,https://www.aeotools.space,302,redirects to ww38 parking host,2026-10-10,github:best-of-ai/ai-directories
 AI Sites Net,https://ai-sites.net/,,no_response: curl: (6) Could not resolve host: ai-sites.net,2026-10-10,github:best-of-ai/ai-directories
+AI Spree,https://aispree.com/,403,redirects to the domain marketplace GrandName (domain for sale),2026-12-15,github:man0l/ai-directories
 AI Tool Hunt,https://www.aitoolhunt.com/,,no_response: curl: (28) Operation timed out after 15004 milliseconds with 0 bytes received,2026-10-10,own
 AI Tools by Neil Patel,https://aitools.neilpatel.com/submit/,200,directory gone: redirects to Ubersuggest apps/integrations page,2026-10-10,github:theshubh77/awesome-saas-directories
 AI Tools Explore,https://aiex.me/,200,parked (/lander redirect),2026-10-10,github:best-of-ai/ai-directories
@@ -14,11 +16,14 @@ AI Tools Guru,https://aitoolguru.com/,,no_response: curl: (28) Operation timed o
 AI Tools Love,https://aitools.love/,,no_response: curl: (6) Could not resolve host: aitools.love,2026-10-10,github:best-of-ai/ai-directories
 AI Tools Pin,https://aitoolspin.com/,,no_response: curl: (6) Could not resolve host: aitoolspin.com,2026-10-10,github:best-of-ai/ai-directories
 AIDir,https://aidir.wiki,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to aidir.wiki:443,2026-10-10,github:best-of-ai/ai-directories
+aier.im,https://aier.im/,,no_response: curl: (6) Could not resolve host: aier.im (no such domain on 1.1.1.1 and 8.8.8.8),2026-12-15,listaify
 AISuperSmart,https://www.aisupersmart.com/ai-tools-directory/,200,parked/for-sale page,2026-10-10,github:best-of-ai/ai-directories
 AiToolz,https://aitoolz.net,200,domain hijacked: adult spam content,2026-10-10,github:best-of-ai/ai-directories
 Aixyz,https://www.aixyz.co,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.aixyz.co:443,2026-10-10,github:best-of-ai/ai-directories
 All Startups,https://www.allstartups.info/Startups/Submit,,no_response: curl: (60) SSL certificate problem: certificate has expired More details here: https://cur,2026-10-10,github:mmccaff/PlacesToPostYourStartup
+All The AI Tools,https://alltheaitools.com/,200,redirected to unrelated site (elarabiadesign.com),2026-12-15,github:best-of-ai/ai-directories
 All Things AI,https://allthingsai.com/,,no_response: curl: (6) Could not resolve host: allthingsai.com,2026-10-10,github:best-of-ai/ai-directories
+alternativeai.tools,https://alternativeai.tools/,,no_response: curl: (6) Could not resolve host: alternativeai.tools (no such domain on 1.1.1.1 and 8.8.8.8),2026-12-15,listaify
 Android Community,https://androidcommunity.com/,,no_response: curl: (28) Connection timed out after 15002 milliseconds,2026-10-10,own
 AppAdvice,https://appadvice.com/,,DNS does not resolve (two independent fetchers),2026-10-10,own
 AppCritic,https://appcritic.net/,,no_response: curl: (28) Connection timed out after 15005 milliseconds,2026-10-10,own
@@ -31,6 +36,7 @@ AppsZoom,https://www.appszoom.com/,,no_response: curl: (7) Failed to connect to 
 Appvita,https://www.appvita.com/,200,redirects to personal site onk.io,2026-10-10,github:mmccaff/PlacesToPostYourStartup
 Best10Apps,https://www.best10apps.com/,521,http_521 (root 521),2026-10-10,own
 BetaPage,https://betapage.co/,200,redirects to different domain pitchwall.co,2026-10-10,own
+Bot List,https://botlist.co/submit,404,"redirected to unrelated site (views4you.com), where /submit is a 404",2026-12-15,github:PayAiX/ai-directories-list
 Builders.to,https://builders.to/projects/new,,no_response: curl: (6) Could not resolve host: builders.to,2026-10-10,github:theshubh77/awesome-saas-directories
 Byblos AI,https://byblosai.com/,200,parked (/lander redirect),2026-10-10,github:best-of-ai/ai-directories
 ChooseTheAI,https://choosetheai.com/,,no_response: curl: (7) Failed to connect to choosetheai.com port 443 after 497 ms: Couldn't connect to ,2026-10-10,github:best-of-ai/ai-directories
@@ -48,6 +54,7 @@ FeedMyApp,https://feedmyapp.com/,,no_response: curl: (28) Operation timed out af
 Futurepedia Wiki,https://futurepedia.wiki,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to futurepedia.wiki:443,2026-10-10,github:best-of-ai/ai-directories
 G2,https://www.g2.com/,403,duplicate: resolves to already-listed G2 Crowd,2026-10-10,github:best-directories/product-hunt-alternatives
 GPTStore.ai,https://gptstore.ai/,500,http_500 (root 500),2026-10-10,own
+HD Robots,https://hdrobots.com/,302,"redirects to http://127.0.0.1/, so nothing answers",2026-12-15,listaify
 IA sur mesure,https://iasurmesure.com/,,no_response: curl: (6) Could not resolve host: iasurmesure.com,2026-10-10,github:best-of-ai/ai-directories
 iOSnoops,https://www.iosnoops.com/,200,parked/for-sale page,2026-10-10,own
 LaunchCaster,https://launchcaster.xyz,,no_response: curl: (6) Could not resolve host: launchcaster.xyz,2026-10-10,github:tmckee09/awesome-product-launch-platforms-2026
@@ -58,6 +65,7 @@ Marketing Tools List,https://marketingtoolslist.com,200,redirects to gambling sp
 Orbic AI,https://orbic.ai,200,parked/for-sale page,2026-10-10,github:best-of-ai/ai-directories
 PeerPush,https://peerpush.net/,200,redirects to different domain peerpush.com,2026-10-10,github:mahseema/awesome-saas-directories
 PitchGround,https://pitchground.com/,404,http_404 (root 404),2026-10-10,github:mahseema/awesome-saas-directories
+PlatformsDirectory.com,https://www.platformsdirectory.com/,,no_response: curl: (6) Could not resolve host: www.platformsdirectory.com (no such domain on 1.1.1.1 and 8.8.8.8),2026-12-15,github:mahseema/awesome-saas-directories
 r/aitools,https://www.reddit.com/r/aitools/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
 r/AppBusiness,https://www.reddit.com/r/AppBusiness/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
 r/ProductHunters,https://www.reddit.com/r/ProductHunters/,200,could not verify subreddit exists (Reddit blocks automated checks),2026-10-10,own
@@ -82,6 +90,7 @@ The iPhone App Review,https://www.theiphoneappreview.com/,200,domain hijacked: g
 There's An AI,https://theresanai.com,,no_response: curl: (6) Could not resolve host: theresanai.com,2026-10-10,github:best-of-ai/ai-directories
 ToolFinder,https://toolfinder.wiki,,no_response: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to toolfinder.wiki:443,2026-10-10,github:best-of-ai/ai-directories
 Tools Hub AI,https://toolshubai.com/,200,parked (/lander redirect),2026-10-10,github:best-of-ai/ai-directories
+ToolsPedia,https://toolspedia.io/,,no_response: curl: (6) Could not resolve host: toolspedia.io (no address record; its name servers belong to a domain-parking service),2026-12-15,listaify;github:iAmCorey/awesome-ai-directory;github:man0l/ai-directories;github:submitaitools/Free-AI-Directories;github:tomrzv/AI-Directories
 Toolwave.io,https://www.toolwave.io,302,redirects to ww38 parking host,2026-10-10,github:best-of-ai/ai-directories
 TrustedBy,https://www.trustedby.ai/,,no_response: curl: (28) Operation timed out after 15005 milliseconds with 0 bytes received,2026-10-10,github:best-of-ai/ai-directories
 TrustList,https://www.trustlist.ai/,,no_response: curl: (60) SSL certificate problem: certificate has expired More details here: https://cur,2026-10-10,github:best-of-ai/ai-directories
