@@ -51,7 +51,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [opensourcealternative.to](https://opensourcealternative.to/) | [page](https://opensourcealternative.to/submit) | form, no account | freemium ($29 paid options shown) | no | alive | 2026-12-14 |
 | [osalt.com](https://osalt.com/) | [page](https://osalt.com/search?e=submit) | ? | freemium | yes | alive | 2026-12-14 |
 | [PeerSpot](https://company.peerspot.com/) | [page](https://company.peerspot.com/why-peerspot/for-vendors) | email | free | ? | alive | 2026-12-14 |
-| [Prodpapa](https://www.prodpapa.com/) | [page](https://www.prodpapa.com/submit) | ? | paid | ? | failing | 2026-12-14 |
+| [Prodpapa](https://www.prodpapa.com/) | [page](https://www.prodpapa.com/submit) | ? | paid | ? | failing | 2026-12-15 |
 | [Product Inspire](https://www.productinspire.com/) | [page](https://www.productinspire.com/register) | account | freemium | ? | alive | 2026-12-14 |
 | [ProvenExpert](https://www.provenexpert.com/) | [page](https://www.provenexpert.com/en-us/register/) | account | free | ? | alive | 2026-12-14 |
 | [Rank in Public](https://rankinpublic.xyz/) | [page](https://rankinpublic.xyz/#pricing) | ? | freemium | ? | alive | 2026-12-14 |
