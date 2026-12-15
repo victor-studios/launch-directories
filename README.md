@@ -1,5 +1,7 @@
 # launch-directories
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/victor-studios/launch-directories/badge)](https://scorecard.dev/viewer/?uri=github.com/victor-studios/launch-directories)
+
 A list of places where you can submit a startup, an app or an AI tool, kept as data. Each row says how you submit, what it costs, whether a CAPTCHA was seen, and when the link was last checked. Where a fact could not be read from the page, the row says `unknown` instead of guessing.
 
 <!-- generated:counts:start -->
@@ -138,4 +140,4 @@ Names and trade marks of the listed places belong to their owners. Being listed 
 
 ---
 
-Maintained by [Victor Studios](https://vstd.io).
+Maintained by [Victor Studios](https://github.com/victor-studios). Documentation: [victor-studios.github.io/open-source](https://victor-studios.github.io/open-source/packages/launch-directories).

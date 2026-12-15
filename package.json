@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "A link-checked list of places to submit a startup, app or AI tool, as JSON and CSV: how to submit, cost, CAPTCHA, and when each link was last checked.",
   "license": "(MIT AND CC-BY-4.0)",
-  "author": "Victor Studios (https://vstd.io)",
+  "author": "Victor Studios (https://github.com/victor-studios)",
   "repository": { "type": "git", "url": "git+https://github.com/victor-studios/launch-directories.git" },
   "homepage": "https://github.com/victor-studios/launch-directories#readme",
   "bugs": "https://github.com/victor-studios/launch-directories/issues",
