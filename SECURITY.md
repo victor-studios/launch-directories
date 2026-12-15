@@ -4,7 +4,7 @@ This repository is a dataset and a few scripts that send read-only GET requests.
 
 ## Reporting
 
-Please **do not open a public issue** for a security problem. On this repository, open **Security → Report a vulnerability**. We aim to answer within 48 hours.
+Please **do not open a public issue** for a security problem. On this repository, open **Security → Report a vulnerability**. We aim to reply within 7 days.
 
 Things worth a private report:
 
