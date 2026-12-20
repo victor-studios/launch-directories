@@ -1,5 +1,7 @@
 # launch-directories
 
+[![CI](https://github.com/victor-studios/launch-directories/actions/workflows/ci.yml/badge.svg)](https://github.com/victor-studios/launch-directories/actions/workflows/ci.yml)
+[![License: MIT and CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue.svg)](#licence)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/victor-studios/launch-directories/badge)](https://scorecard.dev/viewer/?uri=github.com/victor-studios/launch-directories)
 
 A list of places where you can submit a startup, an app or an AI tool, kept as data. Each row says how you submit, what it costs, whether a CAPTCHA was seen, and when the link was last checked. Where a fact could not be read from the page, the row says `unknown` instead of guessing.
@@ -125,6 +127,10 @@ Facts below are from each project's own README or data file, read on 2026-12-15.
 | [Listaify](https://listaify.com) | 1,994 places with terms for each, as a site and a CC BY 4.0 data file. | Written-up terms and prices for each place, a reach level, and a site with filters. | A link check you can run yourself, a dead list, and rows from many other sources. 525 rows here started from Listaify's data. |
 
 If backlink strength is what you are choosing by, use awesome-submitlist or Startup-Launch-List: this list has no Domain Rating, no traffic figures and no dofollow field.
+
+## Related
+
+[next-indexing-kit](https://github.com/victor-studios/next-indexing-kit) (make a Next.js site indexable on launch day); [indexnow-action](https://github.com/victor-studios/indexnow-action) (tell search engines about new pages after each deploy).
 
 ## Contributing
 
