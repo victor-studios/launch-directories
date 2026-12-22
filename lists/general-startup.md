@@ -1,6 +1,6 @@
 # Launch platforms and startup directories
 
-Product Hunt-style launch sites and general startup listings. 374 places.
+Product Hunt-style launch sites and general startup listings. 375 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -108,6 +108,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Für-Gründer.de](https://www.fuer-gruender.de/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Getworm](https://getworm.com/submit-startup) | [page](https://getworm.com/submit-startup) | account | ? | ? | alive | 2026-12-14 |
 | [Go European](https://www.goeuropean.org/) | [page](https://www.goeuropean.org/submit-an-alternative) | form, no account | ? | no | alive | 2026-12-14 |
+| [Goldmarked](https://goldmarked.com/) | [page](https://goldmarked.com/submit) | form, no account | free | no | alive | 2026-12-22 |
 | [GreenRocket](https://greenrocket.app/create) | [page](https://greenrocket.app/create) | account | ? | yes | alive | 2026-12-14 |
 | [Growjo](https://growjo.com/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [GrowthJunkie](https://growthjunkie.com/) | [page](https://growthjunkie.com/account/) | account | ? | yes | alive | 2026-12-14 |

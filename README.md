@@ -7,12 +7,12 @@
 A list of places where you can submit a startup, an app or an AI tool, kept as data. Each row says how you submit, what it costs, whether a CAPTCHA was seen, and when the link was last checked. Where a fact could not be read from the page, the row says `unknown` instead of guessing.
 
 <!-- generated:counts:start -->
-**2213 places**, link-checked between 2026-12-14 and 2026-12-15. 113 more are in the [dead list](data/dead.csv).
+**2214 places**, link-checked between 2026-12-14 and 2026-12-22. 113 more are in the [dead list](data/dead.csv).
 
 | List | Places | Free | Free and paid tiers | Paid | Cost not read |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [AI tool directories](lists/ai-tools.md) | 640 | 164 | 157 | 94 | 225 |
-| [Launch platforms and startup directories](lists/general-startup.md) | 374 | 37 | 53 | 24 | 260 |
+| [Launch platforms and startup directories](lists/general-startup.md) | 375 | 38 | 53 | 24 | 260 |
 | [SaaS and software directories](lists/saas.md) | 101 | 24 | 20 | 6 | 51 |
 | [Developer tool directories](lists/dev-tools.md) | 9 | 4 | 0 | 0 | 5 |
 | [Mobile app sites](lists/mobile-apps.md) | 212 | 12 | 3 | 6 | 191 |
@@ -23,14 +23,14 @@ A list of places where you can submit a startup, an app or an AI tool, kept as d
 | [Lifestyle](lists/lifestyle.md) | 168 | 1 | 0 | 0 | 167 |
 | [Other](lists/other.md) | 39 | 15 | 3 | 10 | 11 |
 
-Shortcut: [76 places with a free listing, an open form, no account and no CAPTCHA seen](lists/free-open-forms.md).
+Shortcut: [77 places with a free listing, an open form, no account and no CAPTCHA seen](lists/free-open-forms.md).
 
 What the checks could and could not read:
 
-- Link: 1883 alive, 309 blocked by a bot wall or refusal, 21 failing.
-- How to submit is known for 1116 places and unknown for 1097.
-- Cost is known for 980 and unknown for 1233.
-- Whether there is a CAPTCHA is known for 502 and unknown for 1711.
+- Link: 1884 alive, 309 blocked by a bot wall or refusal, 21 failing.
+- How to submit is known for 1117 places and unknown for 1097.
+- Cost is known for 981 and unknown for 1233.
+- Whether there is a CAPTCHA is known for 503 and unknown for 1711.
 <!-- generated:counts:end -->
 
 ## Why another list
