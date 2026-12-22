@@ -1,6 +1,6 @@
 # Free, open form, no account, no CAPTCHA seen
 
-Places where the submit page showed a free listing and an open form with no sign-in and no CAPTCHA widget. An invisible challenge can still appear when you submit. 76 places.
+Places where the submit page showed a free listing and an open form with no sign-in and no CAPTCHA widget. An invisible challenge can still appear when you submit. 77 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -65,6 +65,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [全能公式](https://qngsvipai.com/) | [page](https://qngsvipai.com/submit) | form, no account | free | no | blocked | 2026-12-14 |
 | [CoFoundersLab](https://cofounderslab.com/) |  | form, no account | free | no | alive | 2026-12-14 |
 | [FindThatSoftware](https://findthatsoftware.com/vendors) | [page](https://findthatsoftware.com/vendors) | form, no account | free | no | alive | 2026-12-14 |
+| [Goldmarked](https://goldmarked.com/) | [page](https://goldmarked.com/submit) | form, no account | free | no | alive | 2026-12-22 |
 | [Index by Dodo Payments](https://index.dodopayments.com/) | [page](https://index.dodopayments.com/submit) | form, no account | free | no | blocked | 2026-12-14 |
 | [Launching Next](https://www.launchingnext.com/submit/) | [page](https://www.launchingnext.com/submit/) | form, no account | free | no | alive | 2026-12-14 |
 | [Tracxn](https://tracxn.com/) | [page](https://tracxn.com/listyourstartup) | form, no account | free | no | alive | 2026-12-14 |
