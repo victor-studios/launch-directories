@@ -1,6 +1,6 @@
 # Free, open form, no account, no CAPTCHA seen
 
-Places where the submit page showed a free listing and an open form with no sign-in and no CAPTCHA widget. An invisible challenge can still appear when you submit. 77 places.
+Places where the submit page showed a free listing and an open form with no sign-in and no CAPTCHA widget. An invisible challenge can still appear when you submit. 78 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -47,6 +47,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [MaxAEO](https://maxaeo.ai/ai-tools/) | [page](https://maxaeo.ai/ai-tools/submit/) | form, no account | free | no | alive | 2026-12-14 |
 | [MCP Hub](https://www.aimcp.info/) | [page](https://www.aimcp.info/en/submit) | form, no account | free | no | alive | 2026-12-14 |
 | [MCP Server Hub](https://mcpserverhub.net/) | [page](https://mcpserverhub.net/submit) | form, no account | free | no | alive | 2026-12-14 |
+| [MCPMails Open Directory](https://mcpmails.com/directory) | [page](https://mcpmails.com/directory/submit) | form, no account | free | no | alive | 2026-12-26 |
 | [Next Week AI](https://nextweekai.com/) | [page](https://nextweekai.com/submit/) | form, no account | free | no | alive | 2026-12-14 |
 | [PickApps](https://pickapps.org/) | [page](https://pickapps.org/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
 | [PopWebTools](https://www.popwebtools.com/) | [page](https://www.popwebtools.com/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2026-12-14 |
