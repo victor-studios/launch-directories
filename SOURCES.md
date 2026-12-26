@@ -9,7 +9,7 @@ The data as a whole is licensed under [CC BY 4.0](LICENSE-DATA). If you reuse it
 <!-- generated:sources:start -->
 | Source | Licence | Rows that list it | Notice to keep |
 | --- | --- | ---: | --- |
-| [Victor Studios research](https://github.com/victor-studios/launch-directories) (`own`) | ours, CC BY 4.0 | 1085 |  |
+| [Victor Studios research](https://github.com/victor-studios/launch-directories) (`own`) | ours, CC BY 4.0 | 1086 |  |
 | [Listaify places.json](https://listaify.com/) (`listaify`) | CC-BY-4.0 | 525 | Data: Listaify, https://listaify.com |
 | [alvinunreal/awesome-submitlist](https://github.com/alvinunreal/awesome-submitlist) (`github:alvinunreal/awesome-submitlist`) | CC0-1.0 | 74 |  |
 | [best-directories/product-hunt-alternatives](https://github.com/best-directories/product-hunt-alternatives) (`github:best-directories/product-hunt-alternatives`) | CC0-1.0 | 8 |  |

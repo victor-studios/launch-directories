@@ -1,6 +1,6 @@
 # AI tool directories
 
-Directories and catalogues that list AI products, agents and models. 640 places.
+Directories and catalogues that list AI products, agents and models. 641 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -446,6 +446,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [MCP.Directory](https://mcp.directory/) | [page](https://mcp.directory/submit) | form, no account | freemium | no | alive | 2026-12-14 |
 | [MCP.so](https://mcp.so/) | [page](https://mcp.so/submit) | form, no account | freemium (from $39) | no | alive | 2026-12-14 |
 | [MCPExplorer](https://mcpexplorer.com/) | [page](https://mcpexplorer.com/submit) | form, no account | freemium ($15/$99 paid options shown) | no | alive | 2026-12-14 |
+| [MCPMails Open Directory](https://mcpmails.com/directory) | [page](https://mcpmails.com/directory/submit) | form, no account | free | no | alive | 2026-12-26 |
 | [MCPVault](https://mcpvault.io/) | [page](https://mcpvault.io/submit) | ? | freemium (from $29) | ? | alive | 2026-12-14 |
 | [MOEA AI工具庫](https://eii.nat.gov.tw/moeai-plus/ai-tools) |  | ? | ? | ? | alive | 2026-12-14 |
 | [MOGE](https://moge.ai/) |  | ? | ? | ? | alive | 2026-12-14 |
