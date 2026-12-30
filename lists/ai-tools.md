@@ -1,6 +1,6 @@
 # AI tool directories
 
-Directories and catalogues that list AI products, agents and models. 640 places.
+Directories and catalogues that list AI products, agents and models. 641 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -14,6 +14,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [A2A Registry](https://a2aregistry.org/) | [page](https://a2aregistry.org/submit) | ? | ? | ? | alive | 2026-12-14 |
 | [Acid Tools](https://acidtools.com/) | [page](https://acidtools.com/get-started) | account | ? | ? | alive | 2026-12-14 |
 | [Add AI Directory](https://addaidirectory.com/) |  | ? | ? | ? | alive | 2026-12-14 |
+| [Agent Index](https://aiagentindex.com/) | [page](https://aiagentindex.com/get-listed/) | form, no account | freemium | no | alive | 2026-12-30 |
 | [Agent Rank](https://www.agentrank.tech/) | [page](https://www.agentrank.tech/submit) | form, no account | ? | no | blocked | 2026-12-14 |
 | [AgentHunter](https://www.agenthunter.io/) | [page](https://www.agenthunter.io/submit) | account | ? | ? | alive | 2026-12-14 |
 | [Agentic Game Development](https://agenticgamedevelopment.com/) | [page](https://agenticgamedevelopment.com/submit) | form, no account | freemium (from $49) | no | alive | 2026-12-14 |

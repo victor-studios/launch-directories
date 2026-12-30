@@ -1,6 +1,6 @@
 # Other
 
-Marketplaces and app stores that fit nowhere else. 39 places.
+Marketplaces and app stores that fit nowhere else. 40 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -13,6 +13,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AppFolio Stack Marketplace](https://www.appfolio.com/stack/marketplace) | [page](https://vendor.appfolio.com/) | ? | ? | ? | alive | 2026-12-14 |
 | [AWS Marketplace](https://aws.amazon.com/marketplace) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Awwwards](https://www.awwwards.com/) | [page](https://www.awwwards.com/submit/) | ? | paid | ? | alive | 2026-12-14 |
+| [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/) | [page](https://bestaffiliateprograms.cc/list-your-program) | form, no account | freemium ($1 per click on a sponsored card) | no | alive | 2026-12-30 |
 | [Bubble plugin marketplace](https://bubble.io/plugins) |  | ? | free | ? | alive | 2026-12-14 |
 | [Canva Developers](https://www.canva.dev/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Contentstack Marketplace](https://www.contentstack.com/marketplace) | [page](https://www.contentstack.com/company/contact-us/) | ? | free | ? | alive | 2026-12-14 |
