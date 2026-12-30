@@ -1,6 +1,6 @@
 # SaaS and software directories
 
-Software catalogues, review sites and SaaS marketplaces. 101 places.
+Software catalogues, review sites and SaaS marketplaces. 103 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -39,9 +39,11 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Go Publicly](https://go-publicly.com/) | [page](https://go-publicly.com/create) | account | ? | ? | alive | 2026-12-14 |
 | [GoodFirms](https://www.goodfirms.co/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [IndieHustles](https://indiehustles.com/) | [page](https://indiehustles.com/submit) | form, no account | freemium ($9 paid options shown) | no | alive | 2026-12-14 |
+| [itjustclicked](https://itjustclicked.com/) | [page](https://itjustclicked.com/get-listed) | form, no account | freemium | no | alive | 2026-12-30 |
 | [Lifetimo](https://lifetimo.com/) |  | ? | ? | yes | alive | 2026-12-14 |
 | [List My SaaS](https://listmysaas.xyz/) | [page](https://listmysaas.xyz/submit) | account | freemium ($14/$29/$149/$199 paid options shown) | ? | alive | 2026-12-14 |
 | [List Of Freeware](https://listoffreeware.com/) | [page](https://listoffreeware.com/submit-new-freeware/) | form, no account | free | no | alive | 2026-12-14 |
+| [Lister](https://www.lister.ai/) | [page](https://www.lister.ai/companies) | ? | freemium | ? | alive | 2026-12-30 |
 | [MAQTOOB](https://maqtoob.com/) | [page](https://maqtoob.com/login/) | account | ? | ? | alive | 2026-12-14 |
 | [Micro SaaS Examples](https://www.microsaasexamples.com/) | [page](https://www.microsaasexamples.com/submit) | form, no account | ? | no | alive | 2026-12-14 |
 | [Microsaas Apps](https://www.microsaasapps.com/) | [page](https://www.microsaasapps.com/submit) | form, no account | ? | no | alive | 2026-12-14 |
