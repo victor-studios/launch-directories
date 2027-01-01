@@ -27,7 +27,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [BuzzFeed Community](https://www.buzzfeed.com/) | [page](https://www.buzzfeed.com/about/contact) | email | ? | ? | alive | 2027-01-01 |
 | [Calm Sage](https://www.calmsage.com/) | [page](https://www.calmsage.com/contact-us/) | form, no account | ? | yes | alive | 2027-01-01 |
 | [Camille Styles](https://camillestyles.com/) | [page](https://camillestyles.com/contact/) | form, no account | ? | no | alive | 2027-01-01 |
-| [Choosing Therapy](https://www.choosingtherapy.com/) | [page](https://www.choosingtherapy.com/write-for-us/) | form, no account | ? | ? | failing | 2027-01-01 |
+| [Choosing Therapy](https://www.choosingtherapy.com/) | [page](https://www.choosingtherapy.com/write-for-us/) | form, no account | ? | ? | alive | 2027-01-01 |
 | [Cool Material](https://coolmaterial.com/) |  | ? | ? | ? | alive | 2027-01-01 |
 | [Cool Things](https://www.coolthings.com/) | [page](https://www.coolthings.com/contact/) | ? | ? | ? | alive | 2027-01-01 |
 | [Cosmopolitan](https://www.cosmopolitan.com/) | [page](https://www.cosmopolitan.com/career/a28541/advertise-online/) | ? | ? | ? | alive | 2027-01-01 |

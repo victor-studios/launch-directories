@@ -1,6 +1,6 @@
 # Free, open form, no account, no CAPTCHA seen
 
-Places where the submit page showed a free listing and an open form with no sign-in and no CAPTCHA widget. An invisible challenge can still appear when you submit. 77 places.
+Places where the submit page showed a free listing and an open form with no sign-in and no CAPTCHA widget. An invisible challenge can still appear when you submit. 78 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -24,6 +24,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AIToolsList](https://www.aitoolslist.top/) | [page](https://www.aitoolslist.top/submit) | form, no account | free | no | alive | 2027-01-01 |
 | [AiToolsList.Tools](https://aitoolslist.tools/) | [page](https://aitoolslist.tools/submit/) | form, no account | free (reciprocal link/badge required) | no | alive | 2027-01-01 |
 | [AITrustList](https://aitrustlist.com/) | [page](https://aitrustlist.com/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2027-01-01 |
+| [AI创作导航 (CXGN)](https://www.cxgn.cn/) | [page](https://cxgn.cn/submit-zh) | form, no account | free | no | alive | 2027-01-01 |
 | [AI奥义](https://www.aoyii.com/) | [page](https://www.aoyii.com/submit/) | form, no account | free | no | alive | 2027-01-01 |
 | [AI导航 (dreamthere.cn)](https://ai.dreamthere.cn/) | [page](https://ai.dreamthere.cn/site/submit) | form, no account | free | no | alive | 2027-01-01 |
 | [Best AI Agents](https://bestaiagents.ai/) | [page](https://bestaiagents.ai/submit) | form, no account | free | no | alive | 2027-01-01 |

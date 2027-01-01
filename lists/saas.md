@@ -1,6 +1,6 @@
 # SaaS and software directories
 
-Software catalogues, review sites and SaaS marketplaces. 103 places.
+Software catalogues, review sites and SaaS marketplaces. 102 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -90,7 +90,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [SoftwareSuggest](https://www.softwaresuggest.com/) | [page](https://www.softwaresuggest.com/vendors) | account | free | ? | alive | 2027-01-01 |
 | [Spot SaaS](https://www.spotsaas.com/) | [page](https://www.spotsaas.com/get-listed) | ? | free | ? | blocked | 2027-01-01 |
 | [StackLedge](https://www.stackledge.com/) | [page](https://www.stackledge.com/submit) | account | ? | ? | alive | 2027-01-01 |
-| [Startup Ranked](https://startupranked.com/) | [page](https://startupranked.com/submit) | account | freemium | ? | failing | 2027-01-01 |
 | [Startup World](https://www.startupworld.com/) | [page](https://startupworld.com/submit/deal) | form, no account | ? | yes | alive | 2027-01-01 |
 | [Submit My SaaS](https://submitmysaas.com/) | [page](https://submitmysaas.com/projects/submit) | account | freemium | yes | alive | 2027-01-01 |
 | [SuitApp](https://suitapp.de/) | [page](https://suitapp.de/contact/) | form, no account | ? | no | alive | 2027-01-01 |

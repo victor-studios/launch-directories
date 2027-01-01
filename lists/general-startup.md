@@ -75,7 +75,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Days Launch](https://dayslaunch.com/) | [page](https://dayslaunch.com/submit) | account | freemium | ? | alive | 2027-01-01 |
 | [Dealify](https://dealify.com/) | [page](https://dealify.com/pages/contact) | ? | ? | ? | alive | 2027-01-01 |
 | [Dealroom.co](https://dealroom.co/) | [page](https://dealroom.co/contact) | ? | ? | ? | alive | 2027-01-01 |
-| [deutsche-startups.de](https://www.deutsche-startups.de/) |  | ? | ? | ? | failing | 2027-01-01 |
+| [deutsche-startups.de](https://www.deutsche-startups.de/) |  | ? | ? | ? | alive | 2027-01-01 |
 | [Directory Hunt](https://directoryhunt.org/) | [page](https://directoryhunt.org/submit) | account | ? | ? | alive | 2027-01-01 |
 | [Dirs.cc](https://dirs.cc/) | [page](https://dirs.cc/submit) | account | free | ? | alive | 2027-01-01 |
 | [Disrupt Africa](https://disruptafrica.com/) |  | ? | ? | ? | alive | 2027-01-01 |
@@ -214,7 +214,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [ProductCool](https://www.productcool.com/) | [page](https://www.productcool.com/auth/signin?callbackUrl=/submit) | account | ? | ? | alive | 2027-01-01 |
 | [ProductFame](https://productfame.com/products/submit) | [page](https://productfame.com/products/submit) | account | free | ? | alive | 2027-01-01 |
 | [Profit Hunt](https://profithunt.co/) | [page](https://docs.google.com/forms/d/e/1FAIpQLSdcuIN_dg9Xes5f9kCXb-C_Th3DYJGKWafaBgXgZY7tcJxXMw/viewform?usp=sf_link) | form, no account | freemium | ? | alive | 2027-01-01 |
-| [PromoteProject](https://www.promoteproject.com/) | [page](https://www.promoteproject.com/contact) | form, no account | ? | yes | failing | 2027-01-01 |
+| [PromoteProject](https://www.promoteproject.com/) | [page](https://www.promoteproject.com/contact) | form, no account | ? | yes | alive | 2027-01-01 |
 | [Proofstories](https://www.proofstories.io/) | [page](https://proofstories.io/submit/) | account | freemium (free option; paid $5) | ? | blocked | 2027-01-01 |
 | [Ramen.tools](https://ramen.tools/) | [page](https://ramen.tools/upgrade) | ? | ? | ? | alive | 2027-01-01 |
 | [Računalniške novice](https://www.racunalniske-novice.com/) |  | ? | ? | ? | blocked | 2027-01-01 |
@@ -255,7 +255,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Startbase](https://www.startbase.de/) | [page](https://www.startbase.de/organization/new/) | account | ? | ? | alive | 2027-01-01 |
 | [Starter Best](https://starterbest.com/) | [page](https://starterbest.com/submit) | account | freemium | ? | alive | 2027-01-01 |
 | [StartFast](https://startfa.st/submit) | [page](https://startfa.st/submit) | form, no account | ? | no | alive | 2027-01-01 |
-| [Startit](https://startit.rs/) |  | ? | ? | ? | failing | 2027-01-01 |
+| [Startit](https://startit.rs/) |  | ? | ? | ? | alive | 2027-01-01 |
 | [StartItUp](https://www.startitup.sk/) |  | ? | ? | ? | alive | 2027-01-01 |
 | [Startup AI Tools](https://www.startupaitools.com/) | [page](https://www.startupaitools.com/submit-ai-tools/) | ? | paid (from $6) | ? | alive | 2027-01-01 |
 | [Startup Base](https://startupbase.io/submit) | [page](https://startupbase.io/submit) | account | ? | ? | alive | 2027-01-01 |
@@ -349,7 +349,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Toools.design](https://www.toools.design/) | [page](https://www.toools.design/sponsor) | ? | ? | ? | alive | 2027-01-01 |
 | [Topion Networls](https://www.topionetworks.com/) |  | ? | ? | ? | blocked | 2027-01-01 |
 | [Tracxn](https://tracxn.com/) | [page](https://tracxn.com/listyourstartup) | form, no account | free | no | alive | 2027-01-01 |
-| [Trending Topics](https://www.trendingtopics.eu/) | [page](https://www.trendingtopics.eu/contact/) | ? | ? | ? | failing | 2027-01-01 |
+| [Trending Topics](https://www.trendingtopics.eu/) | [page](https://www.trendingtopics.eu/contact/) | ? | ? | ? | alive | 2027-01-01 |
 | [Trendy Startups](https://trendystartups.com/) | [page](https://trendystartups.com/register) | account | ? | ? | alive | 2027-01-01 |
 | [Trust Revenue](https://trust-revenue.com/) | [page](https://trust-revenue.com/submit) | account | freemium | ? | alive | 2027-01-01 |
 | [trusted.de](https://trusted.de/) |  | ? | ? | ? | blocked | 2027-01-01 |

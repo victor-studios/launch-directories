@@ -1,6 +1,6 @@
 # AI tool directories
 
-Directories and catalogues that list AI products, agents and models. 641 places.
+Directories and catalogues that list AI products, agents and models. 639 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -190,10 +190,9 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Aitach](https://aitach.com/) | [page](https://aitach.com/submit-a-tool) | account | freemium | ? | blocked | 2027-01-01 |
 | [AITECHFY](https://aitechfy.com/) |  | ? | paid (from $249) | ? | blocked | 2027-01-01 |
 | [AITL](https://www.artificialintelligencetoolslist.com/) | [page](https://www.artificialintelligencetoolslist.com/post-a-product) | form, no account | freemium | no | alive | 2027-01-01 |
-| [AIToGrow](https://aitogrow.com/) | [page](https://aitogrow.com/#send-your-tool/) | form, no account | freemium ($1/$4.97/$7.99/$8 paid options shown) | yes | failing | 2027-01-01 |
+| [AIToGrow](https://aitogrow.com/) | [page](https://aitogrow.com/#send-your-tool/) | form, no account | freemium ($1/$4.97/$7.99/$8 paid options shown) | yes | alive | 2027-01-01 |
 | [AIToolboard](https://aitoolboard.com/) | [page](https://aitoolboard.com/submit-ai-tool) | ? | freemium (from $75) | ? | alive | 2027-01-01 |
 | [AIToolBox](https://aitoolbox.fyi/) | [page](https://aitoolbox.fyi/en/submit-tool) | ? | freemium (from $9.9) | ? | alive | 2027-01-01 |
-| [AIToolbox](https://www.aitoolbox.tools/) |  | ? | ? | ? | failing | 2027-01-01 |
 | [AiToolex](https://aitoolex.com/) | [page](https://aitoolex.com/submit-ai-tool) | ? | free | ? | alive | 2027-01-01 |
 | [AIToolHub](https://aitoolhub.co/) | [page](https://aitoolhub.co/skills/submit) | form, no account | paid (from $20) | no | blocked | 2027-01-01 |
 | [AIToolHunt](https://aitoolhunt.co/) | [page](https://aitoolhunt.co/submit) | account | free (reciprocal link/badge required) | ? | alive | 2027-01-01 |
@@ -217,7 +216,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [AITrustList](https://aitrustlist.com/) | [page](https://aitrustlist.com/submit) | form, no account | free (reciprocal link/badge required) | no | alive | 2027-01-01 |
 | [AIWget](https://aiwget.com/submit) | [page](https://aiwget.com/submit) | paid only | paid ($19.9/$26.9/$29.9/$39.9 shown; no free option visible) | no | alive | 2027-01-01 |
 | [aixplore](https://aixplore.in/) | [page](https://aixplore.in/submit_tool) | form, no account | ? | yes | alive | 2027-01-01 |
-| [AI创作导航 (CXGN)](https://www.cxgn.cn/) | [page](https://cxgn.cn/submit-zh) | form, no account | free | no | failing | 2027-01-01 |
+| [AI创作导航 (CXGN)](https://www.cxgn.cn/) | [page](https://cxgn.cn/submit-zh) | form, no account | free | no | alive | 2027-01-01 |
 | [AI奥义](https://www.aoyii.com/) | [page](https://www.aoyii.com/submit/) | form, no account | free | no | alive | 2027-01-01 |
 | [AI导航](https://www.8nav.com/) |  | ? | ? | ? | alive | 2027-01-01 |
 | [AI导航](https://xiaoan.cc/) | [page](https://xiaoan.cc/submitter/login?next=%2Fsubmitter) | account | paid (from $15.9) | ? | blocked | 2027-01-01 |
@@ -447,7 +446,6 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [MCP.Directory](https://mcp.directory/) | [page](https://mcp.directory/submit) | form, no account | freemium | no | alive | 2027-01-01 |
 | [MCP.so](https://mcp.so/) | [page](https://mcp.so/submit) | form, no account | freemium (from $39) | no | blocked | 2027-01-01 |
 | [MCPExplorer](https://mcpexplorer.com/) | [page](https://mcpexplorer.com/submit) | form, no account | freemium ($15/$99 paid options shown) | no | alive | 2027-01-01 |
-| [MCPVault](https://mcpvault.io/) | [page](https://mcpvault.io/submit) | ? | freemium (from $29) | ? | failing | 2027-01-01 |
 | [MOEA AI工具庫](https://eii.nat.gov.tw/moeai-plus/ai-tools) |  | ? | ? | ? | alive | 2027-01-01 |
 | [MOGE](https://moge.ai/) |  | ? | ? | ? | alive | 2027-01-01 |
 | [Most Popular AI Tools](https://mostpopularaitools.com) | [page](https://mostpopularaitools.com/launch) | account | ? | ? | blocked | 2027-01-01 |
