@@ -112,3 +112,6 @@ AndroidAppsReview,https://www.androidappsreview.com/,404,home page and submit pa
 AI Tools Directory HCILAB,https://www.hcilab.org/ai-tools-directory/,404,"AI Tools Directory page answers 404, also from the site menu link; hcilab.org itself answers",2026-12-15,github:man0l/ai-directories
 AI Resource Pro,https://airesource.pro,200,"redirects to airesourcepro.com, now a tutorial site with no tool directory or submit page",2026-12-15,github:best-of-ai/ai-directories
 State of Tech,https://stateoftech.net/advertise?submit-an-app-for-review,200,"redirects to howiusethis.com, a tech review blog with no app submission page",2026-12-15,github:mmccaff/PlacesToPostYourStartup
+AIToolbox,https://www.aitoolbox.tools/,200,domain registration expired: the address shows the registrar's renewal page,2027-01-01,github:iAmCorey/awesome-ai-directory
+Startup Ranked,https://startupranked.com/,200,domain registration expired: the address shows the registrar's renewal page,2027-01-01,github:mmmmingos/where-to-submit-your-startup
+MCPVault,https://mcpvault.io/,404,"home page answers 404: the site was removed from its host (Vercel, deployment not found)",2027-01-01,listaify
