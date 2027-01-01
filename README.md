@@ -7,12 +7,12 @@
 A list of places where you can submit a startup, an app or an AI tool, kept as data. Each row says how you submit, what it costs, whether a CAPTCHA was seen, and when the link was last checked. Where a fact could not be read from the page, the row says `unknown` instead of guessing.
 
 <!-- generated:counts:start -->
-**2218 places**, link-checked between 2026-12-14 and 2026-12-30. 113 more are in the [dead list](data/dead.csv).
+**2222 places**, link-checked between 2026-12-14 and 2027-01-01. 113 more are in the [dead list](data/dead.csv).
 
 | List | Places | Free | Free and paid tiers | Paid | Cost not read |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [AI tool directories](lists/ai-tools.md) | 641 | 164 | 158 | 94 | 225 |
-| [Launch platforms and startup directories](lists/general-startup.md) | 375 | 38 | 53 | 24 | 260 |
+| [AI tool directories](lists/ai-tools.md) | 642 | 164 | 158 | 94 | 226 |
+| [Launch platforms and startup directories](lists/general-startup.md) | 378 | 39 | 55 | 24 | 260 |
 | [SaaS and software directories](lists/saas.md) | 103 | 24 | 22 | 6 | 51 |
 | [Developer tool directories](lists/dev-tools.md) | 9 | 4 | 0 | 0 | 5 |
 | [Mobile app sites](lists/mobile-apps.md) | 212 | 12 | 3 | 6 | 191 |
@@ -27,10 +27,10 @@ Shortcut: [77 places with a free listing, an open form, no account and no CAPTCH
 
 What the checks could and could not read:
 
-- Link: 1888 alive, 309 blocked by a bot wall or refusal, 21 failing.
-- How to submit is known for 1120 places and unknown for 1098.
-- Cost is known for 985 and unknown for 1233.
-- Whether there is a CAPTCHA is known for 506 and unknown for 1712.
+- Link: 1892 alive, 309 blocked by a bot wall or refusal, 21 failing.
+- How to submit is known for 1124 places and unknown for 1098.
+- Cost is known for 988 and unknown for 1234.
+- Whether there is a CAPTCHA is known for 506 and unknown for 1716.
 <!-- generated:counts:end -->
 
 ## Why another list

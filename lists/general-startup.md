@@ -1,6 +1,6 @@
 # Launch platforms and startup directories
 
-Product Hunt-style launch sites and general startup listings. 375 places.
+Product Hunt-style launch sites and general startup listings. 378 places.
 
 `?` means it could not be read from the page, not that it is free or absent. **Link** is the result of the last automated check: `alive`, `blocked` (a bot wall or refusal answered) or `failing` (nothing useful answered; a person has not confirmed it yet).
 
@@ -22,6 +22,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Alt Hunt](https://althunt.io/new) | [page](https://althunt.io/new) | account | ? | ? | alive | 2026-12-14 |
 | [Alternative To](https://alternativeto.net/) |  | account | free | ? | blocked | 2026-12-14 |
 | [Alternative.me](https://alternative.me/) | [page](https://alternative.me/how-to/submit-software/) | ? | ? | ? | alive | 2026-12-14 |
+| [Altworthy](https://altworthy.com/) | [page](https://altworthy.com/submit) | account | freemium (free; paid placements are optional) | ? | alive | 2027-01-01 |
 | [American Startups](https://americanstartups.com/) |  | ? | ? | ? | alive | 2026-12-15 |
 | [AMZ123](https://www.amz123.com/) |  | ? | ? | ? | alive | 2026-12-14 |
 | [Ant Directory](https://antdirectory.com/) | [page](https://antdirectory.com/submit) | account | freemium | ? | alive | 2026-12-14 |
@@ -94,6 +95,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [Fazier](https://fazier.com/) | [page](https://fazier.com/submit) | ? | freemium (free option; paid $29/$39/$49/$69/$99) | ? | alive | 2026-12-14 |
 | [FeaturedTool](https://featuredtool.com/) | [page](https://featuredtool.com/submit) | account | freemium | ? | alive | 2026-12-14 |
 | [ferret](https://ferret-plus.com/) |  | ? | ? | ? | alive | 2026-12-14 |
+| [FinderLaunch](https://finderlaunch.com/) | [page](https://finderlaunch.com/submit) | account | freemium (free; $4.99 one-time to pick the day) | ? | alive | 2027-01-01 |
 | [Findly Tools](https://findly.tools/) | [page](https://findly.tools/submit) | account | ? | yes | alive | 2026-12-14 |
 | [FindThatSoftware](https://findthatsoftware.com/vendors) | [page](https://findthatsoftware.com/vendors) | form, no account | free | no | alive | 2026-12-14 |
 | [Firsto](https://www.firsto.co/) | [page](https://firsto.co/projects/submit) | account | ? | yes | alive | 2026-12-14 |
@@ -187,6 +189,7 @@ Generated from [`data/directories.csv`](../data/directories.csv) by `npm run for
 | [No Code Founders](https://nocodefounders.com/) | [page](https://www.nocodefounders.com/list-your-tool) | paid only | paid ($500/$1500 shown; no free option seen on page) | ? | alive | 2026-12-14 |
 | [NoCode List](https://www.nocode.tech/) |  | ? | ? | ? | blocked | 2026-12-14 |
 | [NoCodeList](https://nocodelist.co/) | [page](https://nocodelist.co/sponsor) | ? | ? | ? | alive | 2026-12-14 |
+| [Noizz](https://noizz.io/) | [page](https://noizz.io/launch) | account | free | ? | alive | 2027-01-01 |
 | [NoonLaunch](https://noonlaunch.com/) | [page](https://noonlaunch.com/submit) | account | ? | ? | alive | 2026-12-14 |
 | [Nordic9](https://nordic9.com/) | [page](https://nordic9.com/contact/) | ? | ? | ? | alive | 2026-12-14 |
 | [OGFolio](https://ogfolio.com/) |  | ? | ? | ? | alive | 2026-12-14 |
