@@ -7,7 +7,7 @@
 A list of places where you can submit a startup, an app or an AI tool, kept as data. Each row says how you submit, what it costs, whether a CAPTCHA was seen, and when the link was last checked. Where a fact could not be read from the page, the row says `unknown` instead of guessing.
 
 <!-- generated:counts:start -->
-**2218 places**, link-checked between 2026-12-14 and 2026-12-30. 113 more are in the [dead list](data/dead.csv).
+**2218 places**, link-checked on 2027-01-01. 113 more are in the [dead list](data/dead.csv).
 
 | List | Places | Free | Free and paid tiers | Paid | Cost not read |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -27,7 +27,7 @@ Shortcut: [77 places with a free listing, an open form, no account and no CAPTCH
 
 What the checks could and could not read:
 
-- Link: 1888 alive, 309 blocked by a bot wall or refusal, 21 failing.
+- Link: 1709 alive, 465 blocked by a bot wall or refusal, 44 failing.
 - How to submit is known for 1120 places and unknown for 1098.
 - Cost is known for 985 and unknown for 1233.
 - Whether there is a CAPTCHA is known for 506 and unknown for 1712.
